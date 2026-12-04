@@ -1,0 +1,46 @@
+name: daily-digest
+
+on:
+  # 08:30 Asia/Shanghai = 00:30 UTC
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect digest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python scripts/collect.py --delay 1 --issue
+
+      - name: Commit results
+        run: |
+          git config user.name "dsh-growth-bot"
+          git config user.email "dsh-growth-bot@users.noreply.github.com"
+          git add digest state
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+          else
+            git commit -m "digest: $(date -u +%F)"
+            git push
+          fi
