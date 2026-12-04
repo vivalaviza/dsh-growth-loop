@@ -1,0 +1,411 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Daily GitHub curation for the DSH growth loop.
+
+Stdlib only. Writes digest/YYYY-MM-DD.md, digest/latest.md, digest/INDEX.md,
+state/seen.json (dedupe + watch memory), and optionally one daily Issue.
+
+Usage:
+    py -3 scripts/collect.py --out digest --state state/seen.json --delay 7
+    GITHUB_TOKEN=... GITHUB_REPOSITORY=owner/repo py -3 scripts/collect.py --issue
+"""
+import argparse
+import datetime
+import json
+import math
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+API = "https://api.github.com"
+CST = datetime.timezone(datetime.timedelta(hours=8))
+UA = "dsh-growth-loop/1.0"
+
+
+def now_cst():
+    return datetime.datetime.now(CST)
+
+
+def parse_iso(value):
+    if not value:
+        return None
+    try:
+        return datetime.datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=datetime.timezone.utc
+        )
+    except ValueError:
+        return None
+
+
+def gh_get(url, token=None, retries=4):
+    """GET JSON. Returns None on 404. Waits out rate limits."""
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                return None
+            if exc.code in (403, 429):
+                reset = exc.headers.get("X-RateLimit-Reset")
+                wait = 60
+                if reset:
+                    try:
+                        wait = max(15, int(reset) - int(time.time()) + 2)
+                    except ValueError:
+                        wait = 60
+                wait = min(wait, 75)
+                print("[rate] %s -> %s, sleep %ss" % (url, exc.code, wait), file=sys.stderr)
+                time.sleep(wait)
+                continue
+            raise
+        except Exception as exc:  # network hiccup
+            if attempt == retries - 1:
+                raise
+            print("[warn] %s: %s" % (url, exc), file=sys.stderr)
+            time.sleep(5)
+    return None
+
+
+def gh_post(url, token, payload, retries=2):
+    data = json.dumps(payload).encode("utf-8")
+    headers = {
+        "User-Agent": UA,
+        "Accept": "application/vnd.github+json",
+        "Authorization": "Bearer " + token,
+        "Content-Type": "application/json; charset=utf-8",
+    }
+    for attempt in range(retries):
+        req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:300]
+            print("[warn] POST %s -> %s %s" % (url, exc.code, body), file=sys.stderr)
+            return None
+    return None
+
+
+def search_repos(query, token, per_page=15):
+    params = urllib.parse.urlencode(
+        {"q": query, "sort": "stars", "order": "desc", "per_page": per_page}
+    )
+    data = gh_get("%s/search/repositories?%s" % (API, params), token)
+    if not data:
+        return []
+    return data.get("items") or []
+
+
+def score_item(item, keywords):
+    stars = int(item.get("stargazers_count") or 0)
+    score = 12.0 * math.log10(stars + 10)
+    pushed = parse_iso(item.get("pushed_at"))
+    if pushed:
+        days = (now_cst() - pushed).days
+        score += max(0.0, 25.0 - days / 7.0)
+    text = " ".join(
+        filter(
+            None,
+            [
+                item.get("full_name", ""),
+                item.get("description") or "",
+                " ".join(item.get("topics") or []),
+            ],
+        )
+    ).lower()
+    hits = [kw for kw in keywords if kw.lower() in text]
+    score += 6.0 * min(len(hits), 4)
+    if item.get("archived"):
+        score -= 40.0
+    return round(score, 1), hits
+
+
+def matches_require(item, require):
+    if not require:
+        return True
+    text = " ".join(
+        filter(
+            None,
+            [
+                item.get("full_name", ""),
+                item.get("description") or "",
+                " ".join(item.get("topics") or []),
+            ],
+        )
+    ).lower()
+    return any(term.lower() in text for term in require)
+
+
+def human_days(pushed):
+    if not pushed:
+        return "未知"
+    days = (now_cst() - pushed).days
+    if days <= 0:
+        return "今天"
+    if days == 1:
+        return "昨天"
+    return "%d 天前" % days
+
+
+def stars_label(n):
+    n = int(n or 0)
+    if n >= 1000:
+        return "%.1fk" % (n / 1000.0)
+    return str(n)
+
+
+def watch_updates(watch, state, token):
+    rows = []
+    store = state.setdefault("watch", {})
+    for entry in watch:
+        repo = entry["repo"]
+        info = gh_get("%s/repos/%s" % (API, repo), token)
+        if not info:
+            continue
+        tag = None
+        published = None
+        rel = gh_get("%s/repos/%s/releases/latest" % (API, repo), token)
+        if rel and rel.get("tag_name"):
+            tag = rel["tag_name"]
+            published = rel.get("published_at") or ""
+        else:
+            commits = gh_get(
+                "%s/repos/%s/commits?per_page=1" % (API, repo), token
+            )
+            if commits:
+                tag = (commits[0].get("sha") or "")[:7]
+                published = (commits[0].get("commit") or {}).get("committer", {}).get(
+                    "date", ""
+                )
+        if not tag:
+            continue
+        key = "%s@%s" % (repo, tag)
+        fresh = store.get(repo) != key
+        store[repo] = key
+        rows.append(
+            {
+                "repo": repo,
+                "note": entry.get("note", ""),
+                "tag": tag,
+                "date": (published or "")[:10],
+                "fresh": fresh,
+            }
+        )
+    return rows
+
+
+def write_text(path, text):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
+def build_index(digest_dir, limit=30):
+    names = sorted(
+        [n for n in os.listdir(digest_dir) if n.endswith(".md") and n[0].isdigit()],
+        reverse=True,
+    )
+    lines = ["# Digest 索引", "", "最新在 `digest/latest.md`。", ""]
+    for name in names[:limit]:
+        lines.append("- [%s](%s)" % (name[:-3], name))
+    write_text(os.path.join(digest_dir, "INDEX.md"), "\n".join(lines) + "\n")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--topics", default="topics.json")
+    ap.add_argument("--out", default="digest")
+    ap.add_argument("--state", default="state/seen.json")
+    ap.add_argument("--delay", type=float, default=7.0)
+    ap.add_argument("--top", type=int, default=0, help="override top_per_topic")
+    ap.add_argument("--issue", action="store_true", help="open the daily issue")
+    ap.add_argument("--min-score", type=float, default=58.0, help="issue threshold")
+    args = ap.parse_args()
+
+    token = os.environ.get("GITHUB_TOKEN") or ""
+    repo_slug = os.environ.get("GITHUB_REPOSITORY") or ""
+
+    with open(args.topics, "r", encoding="utf-8") as fh:
+        cfg = json.load(fh)
+
+    state = {"items": {}, "watch": {}, "issues": {}}
+    if os.path.exists(args.state):
+        try:
+            with open(args.state, "r", encoding="utf-8") as fh:
+                loaded = json.load(fh)
+            state.update(loaded)
+        except ValueError:
+            print("[warn] state file unreadable, starting fresh", file=sys.stderr)
+
+    top_n = args.top or int(cfg.get("top_per_topic", 5))
+    dedupe_days = int(cfg.get("dedupe_days", 10))
+    today = now_cst().strftime("%Y-%m-%d")
+
+    seen = state.setdefault("items", {})
+    sections = []
+    new_items = []
+    skipped = 0
+
+    for topic in cfg["topics"]:
+        merged = {}
+        for query in topic["queries"]:
+            items = search_repos(query, token)
+            for item in items:
+                full = item.get("full_name")
+                if not full:
+                    continue
+                if full not in merged or (
+                    (item.get("stargazers_count") or 0)
+                    > (merged[full].get("stargazers_count") or 0)
+                ):
+                    merged[full] = item
+            time.sleep(args.delay)
+        rows = []
+        for full, item in merged.items():
+            if int(item.get("stargazers_count") or 0) < int(topic.get("min_stars", 0)):
+                continue
+            if not matches_require(item, topic.get("require")):
+                continue
+            score, hits = score_item(item, topic.get("keywords", []))
+            record = seen.get(full)
+            if record:
+                last = parse_iso(record.get("last", "") + "T00:00:00Z")
+                recent = last and (now_cst() - last).days <= dedupe_days
+                if recent and score <= float(record.get("score", 0)) * 1.15:
+                    skipped += 1
+                    continue
+            rows.append({"item": item, "score": score, "hits": hits})
+            if not record:
+                new_items.append(
+                    {"full": full, "url": item.get("html_url"), "score": score,
+                     "stars": item.get("stargazers_count"), "desc": item.get("description") or "",
+                     "action": topic.get("action", "")}
+                )
+        rows.sort(key=lambda r: r["score"], reverse=True)
+        sections.append({"topic": topic, "rows": rows[:top_n], "total": len(rows)})
+        for row in rows[:top_n]:
+            full = row["item"]["full_name"]
+            rec = seen.setdefault(full, {"first": today})
+            rec["last"] = today
+            rec["score"] = row["score"]
+
+    watch_rows = watch_updates(cfg.get("watch", []), state, token)
+
+    lines = []
+    total_new = len(new_items)
+    lines.append("# 每日增长摘要 · %s" % today)
+    lines.append("")
+    lines.append(
+        "> 自动生成 %s (Asia/Shanghai) · %d 个方向 · 新上榜 %d 条 / 去重跳过 %d 条"
+        % (now_cst().strftime("%H:%M"), len(cfg["topics"]), total_new, skipped)
+    )
+    lines.append("> 落地前先读该仓库 README；本文件只做筛选，不代表可用。")
+    lines.append("")
+
+    if watch_rows:
+        lines.append("## 上游更新")
+        lines.append("")
+        for row in watch_rows:
+            flag = " 🆕" if row["fresh"] else ""
+            note = ("（%s）" % row["note"]) if row["note"] else ""
+            lines.append(
+                "- **%s**%s → `%s` %s%s"
+                % (row["repo"], note, row["tag"], row["date"], flag)
+            )
+        lines.append("")
+
+    for idx, sec in enumerate(sections, 1):
+        topic = sec["topic"]
+        lines.append("## %d. %s" % (idx, topic["label"]))
+        lines.append("")
+        if not sec["rows"]:
+            lines.append("_今日无新增（或全部被去重）。_")
+            lines.append("")
+            continue
+        for n, row in enumerate(sec["rows"], 1):
+            item = row["item"]
+            hits = " · ".join("`%s`" % h for h in row["hits"][:4])
+            meta = "★%s · %s更新" % (
+                stars_label(item.get("stargazers_count")),
+                human_days(parse_iso(item.get("pushed_at"))),
+            )
+            if hits:
+                meta += " · " + hits
+            desc = (item.get("description") or "").replace("\n", " ").strip()
+            if len(desc) > 110:
+                desc = desc[:107] + "..."
+            lines.append(
+                "%d. **[%s](%s)** %s" % (n, item["full_name"], item.get("html_url"), meta)
+            )
+            if desc:
+                lines.append("   %s" % desc)
+        lines.append("")
+        if topic.get("action"):
+            lines.append("> 建议：%s" % topic["action"])
+            lines.append("")
+
+    body = "\n".join(lines) + "\n"
+    write_text(os.path.join(args.out, "%s.md" % today), body)
+    write_text(os.path.join(args.out, "latest.md"), body)
+    build_index(args.out, limit=int(cfg.get("index_limit", 30)))
+
+    state["updated"] = now_cst().strftime("%Y-%m-%d %H:%M")
+    state["last_run"] = {"new": total_new, "skipped": skipped, "topics": len(cfg["topics"])}
+    os.makedirs(os.path.dirname(args.state) or ".", exist_ok=True)
+    with open(args.state, "w", encoding="utf-8", newline="\n") as fh:
+        json.dump(state, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+
+    print("digest written for %s: new=%d skipped=%d" % (today, total_new, skipped))
+
+    if args.issue and token and repo_slug:
+        already = state.setdefault("issues", {}).get(today)
+        candidates = [n for n in new_items if n["score"] >= args.min_score]
+        if already:
+            print("issue already opened today (%s), skip" % already)
+        elif not candidates:
+            print("no issue: no new item above %.1f" % args.min_score)
+        else:
+            candidates.sort(key=lambda n: n["score"], reverse=True)
+            lines = [
+                "自动化日报 %s 的高分新条目。逐条读 README 再决定，别直接装。" % today,
+                "",
+            ]
+            for n in candidates[:6]:
+                lines.append(
+                    "- [ ] [%s](%s) ★%s — %s"
+                    % (
+                        n["full"],
+                        n["url"],
+                        stars_label(n["stars"]),
+                        (n["desc"] or "")[:100],
+                    )
+                )
+                if n["action"]:
+                    lines.append("  - 动作：%s" % n["action"])
+            payload = {
+                "title": "[daily] %s · %d 条待筛" % (today, len(candidates[:6])),
+                "body": "\n".join(lines),
+                "labels": [],
+            }
+            created = gh_post(
+                "%s/repos/%s/issues" % (API, repo_slug), token, payload
+            )
+            if created:
+                state["issues"][today] = str(created.get("number"))
+                print("issue #%s created" % created.get("number"))
+                with open(args.state, "w", encoding="utf-8", newline="\n") as fh:
+                    json.dump(state, fh, ensure_ascii=False, indent=1, sort_keys=True)
+                    fh.write("\n")
+
+
+if __name__ == "__main__":
+    main()
