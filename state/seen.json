@@ -1,27 +1,15 @@
 {
- "issues": {
-  "2026-12-04": "1"
- },
+ "issues": {},
  "items": {
   "Azornes/Comfyui-Resolution-Master": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 74.7
   },
-  "Ebony-Vinyl/dsh-our-free-model": {
+  "Kilo-Org/kilocode": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 108.7
-  },
-  "Graphify-Labs/graphify": {
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 99.3
-  },
-  "LibreChat-AI/LibreChat": {
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 105.2
+   "score": 96.4
   },
   "Paper2Poster/Paper2Poster": {
    "first": "2026-12-04",
@@ -38,90 +26,105 @@
    "last": "2026-12-04",
    "score": 63.3
   },
-  "affaan-m/ECC": {
+  "TencentCloud/TencentDB-Agent-Memory": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 102.7
+   "score": 91.0
   },
-  "ankitects/anki": {
+  "VoltAgent/awesome-agent-skills": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 79.3
+   "score": 91.4
   },
-  "bytedance/deer-flow": {
+  "alirezarezvani/claude-skills": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 96.2
+   "score": 96.9
+  },
+  "anywhere-labs/dsh-desktop": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 97.9
   },
   "ccch1mneyyy/dsh-Go": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 104.0
   },
+  "ccch1mneyyy/dsh-TUI": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 96.3
+  },
   "chengzeyi/Comfy-WaveSpeed": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 85.9
   },
-  "deepseek-ai/deepseek-harness": {
+  "dataelement/dsh-desktop": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 113.8
-  },
-  "farion1231/cc-switch": {
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 105.4
-  },
-  "google-gemini/gemini-cli": {
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 97.5
+   "score": 100.4
   },
   "icip-cas/PPTAgent": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 92.3
   },
+  "kingcharleslzy-ai/dsh-purge": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 98.8
+  },
   "leeguooooo/claude-code-usage-bar": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 80.2
+  },
+  "manaflow-ai/cmux": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 90.6
   },
   "microsoft/LLMLingua": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 88.7
   },
+  "mksglu/context-mode": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 91.5
+  },
   "open-xml-templating/docxtemplater": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 78.8
+  },
+  "opencrabs/opencrabs": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 67.2
   },
   "ranxianglei/billion-context": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 96.5
   },
-  "router-for-me/CLIProxyAPI": {
+  "rohitg00/agentmemory": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 100.3
+   "score": 84.7
   },
   "ruvnet/RuVector": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 81.1
   },
-  "ruvnet/ruflo": {
+  "samugit83/redamon": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 102.0
-  },
-  "sickn33/agentic-awesome-skills": {
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 99.5
+   "score": 85.7
   },
   "snchimata/tokenfold": {
    "first": "2026-12-04",
@@ -148,20 +151,20 @@
    "last": "2026-12-04",
    "score": 85.3
   },
-  "tw93/Pake": {
+  "topoteretes/cognee": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 100.7
+   "score": 91.4
   },
   "vizart-vj/ComfyUI-MiniMax-H3-LongMedia": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 71.4
   },
-  "volcengine/OpenViking": {
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
    "first": "2026-12-04",
    "last": "2026-12-04",
-   "score": 98.6
+   "score": 88.4
   },
   "wjluoxiao/XB_ToolBox": {
    "first": "2026-12-04",
@@ -172,19 +175,14 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 70.5
-  },
-  "zhayujie/CowAgent": {
-   "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 105.2
   }
  },
  "last_run": {
-  "new": 173,
-  "skipped": 2,
+  "new": 133,
+  "skipped": 0,
   "topics": 7
  },
- "updated": "2026-12-04 19:10",
+ "updated": "2026-12-04 19:22",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@841f76d",
