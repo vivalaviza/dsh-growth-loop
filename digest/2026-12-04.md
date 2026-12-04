@@ -1,6 +1,6 @@
 # 每日增长摘要 · 2026-12-04
 
-> 自动生成 19:10 (Asia/Shanghai) · 7 个方向 · 新上榜 173 条 / 去重跳过 2 条
+> 自动生成 19:22 (Asia/Shanghai) · 7 个方向 · 新上榜 133 条 / 去重跳过 0 条
 > 落地前先读该仓库 README；本文件只做筛选，不代表可用。
 
 ## 上游更新
@@ -27,16 +27,16 @@
 
 ## 2. DSH 插件与工作流
 
-1. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ★290.8k · 5 天前更新 · `plugin` · `harness` · `dsh` · `agent`
-   DeepSeek Harness: Everything is a Plugin.
-2. **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** ★94.0k · 今天更新 · `plugin` · `harness` · `dsh` · `tool`
-   在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is insta...
-3. **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** ★159.1k · 今天更新 · `harness` · `tool` · `skill`
-   A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. O...
-4. **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** ★48.2k · 今天更新 · `harness` · `tool` · `skill` · `agent`
-   Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with me...
-5. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ★38.0k · 今天更新 · `plugin` · `harness` · `dsh` · `agent`
+1. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ★38.0k · 今天更新 · `plugin` · `harness` · `dsh` · `agent`
    dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+2. **[dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop)** ★19.3k · 今天更新 · `plugin` · `harness` · `dsh` · `agent`
+   DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版
+3. **[kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)** ★15.3k · 3 天前更新 · `plugin` · `harness` · `dsh` · `tool`
+   dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
+4. **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** ★37.3k · 今天更新 · `plugin` · `harness` · `dsh`
+   为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。
+5. **[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** ★8.7k · 今天更新 · `plugin` · `harness` · `dsh` · `agent`
+   DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mous...
 
 > 建议：看接口与权限要求；撞名工具先查本地 node_modules，再决定是否装。
 
@@ -57,31 +57,31 @@
 
 ## 4. 自主性与记忆
 
-1. **[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)** ★47.8k · 今天更新 · `memory` · `self` · `skill` · `subagent`
-   The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models ...
-2. **[affaan-m/ECC](https://github.com/affaan-m/ECC)** ★316.2k · 2 天前更新 · `memory` · `skill`
-   The agent harness performance optimization system. Skills, instincts, memory, security, and research-first ...
-3. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** ★82.8k · 今天更新 · `memory` · `autonomous` · `self`
-   🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and ...
-4. **[volcengine/OpenViking](https://github.com/volcengine/OpenViking)** ★43.2k · 今天更新 · `memory` · `self` · `skill`
-   Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
-5. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ★86.1k · 今天更新 · `skill` · `subagent`
-   An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandbo...
+1. **[topoteretes/cognee](https://github.com/topoteretes/cognee)** ★33.8k · 今天更新 · `memory` · `skill`
+   Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory wi...
+2. **[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)** ★31.3k · 今天更新 · `memory` · `skill`
+   TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code int...
+3. **[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** ★20.4k · 2 天前更新 · `autonomous` · `skill`
+   ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model...
+4. **[samugit83/redamon](https://github.com/samugit83/redamon)** ★3.6k · 昨天更新 · `autonomous` · `self` · `skill`
+   Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomou...
+5. **[rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)** ★30.8k · 昨天更新 · `memory`
+   #1 Persistent memory for AI coding agents based on real-world benchmarks
 
 > 建议：只摘规则和机制，写成 AGENTS.md 条目；不引整套框架进会话。
 
 ## 5. GPT / Gemini 用法
 
-1. **[tw93/Pake](https://github.com/tw93/Pake)** ★64.2k · 今天更新 · `gemini` · `gpt` · `cli`
-   Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
-2. **[router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** ★60.0k · 今天更新 · `gemini` · `gpt` · `cli`
-   Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex...
-3. **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** ★50.8k · 今天更新 · `gemini` · `cli` · `workflow`
-   3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog ...
-4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ★156.9k · 今天更新 · `gemini` · `cli`
-   Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /grap...
-5. **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** ★109.6k · 今天更新 · `gemini` · `cli`
-   An open-source AI agent that brings the power of Gemini directly into your terminal.
+1. **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** ★30.9k · 今天更新 · `gemini` · `prompt` · `cli`
+   410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable re...
+2. **[Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode)** ★28.2k · 今天更新 · `gemini` · `gpt` · `cli`
+   Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular ...
+3. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** ★34.8k · 今天更新 · `gemini` · `cli`
+   Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS...
+4. **[VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** ★37.8k · 4 天前更新 · `gemini` · `cli`
+   A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claud...
+5. **[manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)** ★29.1k · 今天更新 · `gemini` · `cli`
+   Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built f...
 
 > 建议：把可复用的提示词结构抄进本地提示词库；注意模型版本与配额差异。
 
@@ -106,12 +106,12 @@
    Building the self-learning layer next-gen agents will ship with, learning skills from real work.
 2. **[ruvnet/RuVector](https://github.com/ruvnet/RuVector)** ★4.7k · 今天更新 · `learn` · `memory`
    RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB ...
-3. **[ankitects/anki](https://github.com/ankitects/anki)** ★33.2k · 今天更新
-   Anki is a smart spaced repetition flashcard program
-4. **[sno-ai/sno-station](https://github.com/sno-ai/sno-station)** ★1.0k · 今天更新 · `skill` · `learn` · `memory`
+3. **[sno-ai/sno-station](https://github.com/sno-ai/sno-station)** ★1.0k · 今天更新 · `skill` · `learn` · `memory`
    When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex...
-5. **[sno-ai/sno-station-skills](https://github.com/sno-ai/sno-station-skills)** ★876 · 昨天更新 · `skill` · `learn`
+4. **[sno-ai/sno-station-skills](https://github.com/sno-ai/sno-station-skills)** ★876 · 昨天更新 · `skill` · `learn`
    Sno: Smart agents. Senior habits. Better every day. Open-source skills that make Claude Code, Codex, Cursor...
+5. **[opencrabs/opencrabs](https://github.com/opencrabs/opencrabs)** ★1.0k · 今天更新 · `learn`
+   The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks...
 
 > 建议：只取可执行方法（练习回路、复盘格式），落成规则卡，不写空泛愿景。
 
