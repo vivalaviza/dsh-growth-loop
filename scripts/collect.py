@@ -363,9 +363,12 @@ def token_check(gh_token, notion_token, db):
     """Validate both tokens. Non-zero exit makes GitHub Actions email the owner."""
     ok = True
     if gh_token:
-        user = gh_get("%s/user" % API, gh_token)
-        print("[gh] %s" % (("ok " + (user or {}).get("login", "")) if user else "FAIL"))
-        ok = ok and bool(user)
+        # /rate_limit works for classic PATs, fine-grained PATs and the
+        # Actions installation token; /user 403s for installation tokens.
+        rl = gh_get("%s/rate_limit" % API, gh_token, retries=2)
+        core = ((rl or {}).get("resources") or {}).get("core") or {}
+        print("[gh] %s core_remaining=%s" % ("ok" if rl else "FAIL", core.get("remaining")))
+        ok = ok and bool(rl)
     if notion_token and db:
         me = notion_req("%s/users/me" % NOTION_API, notion_token)
         if me and me.get("id"):
