@@ -374,6 +374,19 @@ def main():
 
     if args.issue and token and repo_slug:
         already = state.setdefault("issues", {}).get(today)
+        if not already:
+            existing = gh_get(
+                "%s/repos/%s/issues?state=all&per_page=50" % (API, repo_slug), token
+            )
+            hits = [
+                it.get("number")
+                for it in (existing or [])
+                if str(it.get("title", "")).startswith("[daily] %s" % today)
+                and it.get("number")
+            ]
+            if hits:
+                already = str(min(hits))
+                state["issues"][today] = already
         candidates = [n for n in new_items if n["score"] >= args.min_score]
         if already:
             print("issue already opened today (%s), skip" % already)
