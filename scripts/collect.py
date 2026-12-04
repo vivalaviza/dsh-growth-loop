@@ -202,6 +202,154 @@ def watch_updates(watch, state, token):
     return rows
 
 
+NOTION_API = "https://api.notion.com/v1"
+NOTION_VERSION = "2022-06-28"
+
+# What an item is actually good for, per direction. The cloud has no LLM, so
+# every annotation is rule-based: honest, cheap, and stable across runs.
+USAGE = {
+    "ComfyUI 优化": "直接影响本机 Krea2 4 步出图流程：看它是否省显存、提速，或补一个现在缺的节点。",
+    "DSH 插件与工作流": "能装进 DSH profile 补一个缺的能力；装前先 grep 本地同名工具，避免 tool 撞名。",
+    "省 token / 上下文": "影响长会话预算：先想清它替换的是现在的压缩 / 检索 / 注入哪一步。",
+    "自主性与记忆": "只抄机制（触发条件 + 状态机）进 AGENTS.md，不引整套框架。",
+    "GPT / Gemini 用法": "给你 GPT / Gemini 的具体用法（提示词结构、CLI 工作流），注意配额与账号要求。",
+    "学术 PPT": "用于课程汇报与答辩：优先可编辑 pptx 或 HTML 模板，别选只能出图的。",
+    "自主学习 / 自我成长": "当练习回路参考：看它怎么安排每日任务与复盘，改成自己能跑的形式。",
+}
+
+
+def notion_req(url, token, method="GET", payload=None):
+    data = json.dumps(payload).encode("utf-8") if payload is not None else None
+    headers = {
+        "Authorization": "Bearer " + token,
+        "Notion-Version": NOTION_VERSION,
+        "Content-Type": "application/json; charset=utf-8",
+        "User-Agent": UA,
+    }
+    for attempt in range(3):
+        req = urllib.request.Request(url, data=data, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                raw = resp.read().decode("utf-8")
+                return json.loads(raw) if raw else {}
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:300]
+            if exc.code == 429:
+                time.sleep(2 * (attempt + 1))
+                continue
+            print(
+                "[notion] %s %s -> %s %s" % (method, url, exc.code, body),
+                file=sys.stderr,
+            )
+            return None
+        except Exception as exc:
+            if attempt == 2:
+                print("[notion] %s: %s" % (url, exc), file=sys.stderr)
+                return None
+            time.sleep(3)
+    return None
+
+
+def first_step(item, stars, days):
+    desc = (item.get("description") or "").lower()
+    if item.get("archived"):
+        return "已归档：只当参考资料，别花时间"
+    if stars < 200 and days is not None and days <= 10:
+        return "很新的项目：先看 README 首屏判断是否玩具，再决定要不要深看"
+    if any(k in desc for k in ("demo", "playground", "example")):
+        return "先跑 demo（README 前两屏通常有命令），读全文之前就动手"
+    if any(k in desc for k in ("pip ", "npm ", "docker", "cli", "install")):
+        return "有安装入口：10 分钟内本地跑一次，跑不起来就放弃"
+    if any(k in desc for k in ("benchmark", "paper", "eval")):
+        return "先核数字来源与评测方法，别只看 README 的结论"
+    return "扫 README 的 Features 与 Limitations 两段，10 分钟判去留"
+
+
+def notion_priority(label, stars, days):
+    recent = days is not None and days <= 45
+    if label in ("ComfyUI 优化", "省 token / 上下文") and stars >= 500 and recent:
+        return "高"
+    if label == "DSH 插件与工作流" and stars >= 300 and recent:
+        return "高"
+    if stars >= 1000 or (days is not None and days <= 14):
+        return "中"
+    return "低"
+
+
+def notion_props(label, item, score, today):
+    stars = int(item.get("stargazers_count") or 0)
+    pushed = parse_iso(item.get("pushed_at"))
+    days = (now_cst() - pushed).days if pushed else None
+    title = "%s ★%s" % (item["full_name"], stars_label(stars))
+    return {
+        "项目": {"title": [{"type": "text", "text": {"content": title}}]},
+        "日期": {"date": {"start": today}},
+        "方向": {"select": {"name": label}},
+        "能用来干什么": {
+            "rich_text": [
+                {
+                    "type": "text",
+                    "text": {
+                        "content": USAGE.get(label, "先读 README 判断它解决你哪个具体问题。")
+                    },
+                }
+            ]
+        },
+        "第一步": {
+            "rich_text": [{"type": "text", "text": {"content": first_step(item, stars, days)}}]
+        },
+        "优先级": {"select": {"name": notion_priority(label, stars, days)}},
+        "状态": {"select": {"name": "待看"}},
+        "链接": {"url": item.get("html_url") or ""},
+    }
+
+
+def notion_existing_titles(db, token, today):
+    titles = set()
+    payload = {
+        "filter": {"property": "日期", "date": {"equals": today}},
+        "page_size": 100,
+    }
+    while True:
+        res = notion_req("%s/databases/%s/query" % (NOTION_API, db), token, "POST", payload)
+        if not res:
+            break
+        for page in res.get("results") or []:
+            props = page.get("properties") or {}
+            title = props.get("项目", {}).get("title") or []
+            if title:
+                titles.add(title[0].get("plain_text", ""))
+        cursor = res.get("next_cursor")
+        if not res.get("has_more") or not cursor:
+            break
+        payload["start_cursor"] = cursor
+    return titles
+
+
+def notion_push(db, token, sections, today, limit, dry=False):
+    existing = set() if dry else notion_existing_titles(db, token, today)
+    made = 0
+    for sec in sections:
+        label = sec["topic"]["label"]
+        for row in sec["rows"][:limit]:
+            props = notion_props(label, row["item"], row["score"], today)
+            title = props["项目"]["title"][0]["text"]["content"]
+            if dry:
+                print("[dry] %-18s | %s | %s" % (label, title, props["第一步"]["rich_text"][0]["text"]["content"]))
+                made += 1
+                continue
+            if title in existing:
+                continue
+            payload = {"parent": {"database_id": db}, "properties": props}
+            res = notion_req("%s/pages" % NOTION_API, token, "POST", payload)
+            if res and res.get("id"):
+                made += 1
+                existing.add(title)
+            time.sleep(0.4)
+    print("[notion] %s %d rows" % ("would push" if dry else "pushed", made))
+    return made
+
+
 def write_text(path, text):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
@@ -228,6 +376,10 @@ def main():
     ap.add_argument("--top", type=int, default=0, help="override top_per_topic")
     ap.add_argument("--issue", action="store_true", help="open the daily issue")
     ap.add_argument("--min-score", type=float, default=58.0, help="issue threshold")
+    ap.add_argument("--notion", action="store_true", help="push rows to Notion")
+    ap.add_argument("--notion-dry", action="store_true", help="print Notion rows, write nothing")
+    ap.add_argument("--notion-db", default="", help="override NOTION_DB")
+    ap.add_argument("--notion-limit", type=int, default=4, help="rows per direction")
     args = ap.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN") or ""
@@ -490,6 +642,17 @@ def main():
                 with open(args.state, "w", encoding="utf-8", newline="\n") as fh:
                     json.dump(state, fh, ensure_ascii=False, indent=1, sort_keys=True)
                     fh.write("\n")
+
+    if args.notion or args.notion_dry:
+        n_token = os.environ.get("NOTION_TOKEN") or ""
+        db = args.notion_db or os.environ.get("NOTION_DB") or ""
+        limit = max(1, int(args.notion_limit))
+        if args.notion_dry:
+            notion_push(db, n_token, sections, today, limit, dry=True)
+        elif not n_token or not db:
+            print("[notion] skip: NOTION_TOKEN / NOTION_DB not set", file=sys.stderr)
+        else:
+            notion_push(db, n_token, sections, today, limit)
 
 
 if __name__ == "__main__":
