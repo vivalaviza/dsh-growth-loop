@@ -19,16 +19,28 @@
 
 ## 一次性部署（约 3 分钟）
 
-1. **建 PAT**：GitHub → Settings → Developer settings → Personal access tokens → **Tokens (classic)** → 勾 `repo` 和 `workflow` → 生成，复制 `ghp_...`。
-2. **本机发布**（不需要 git；默认执行策略会拦 .ps1，必须带 Bypass）：
+1. **建 PAT**（二选一）：
+   - 推荐 fine-grained：GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → 只勾本仓库 → `Contents: Read and write`。
+   - 或 classic：勾 `repo` + `workflow`，复制 `ghp_...`。
+2. **本机发布**（不需要 git；默认执行策略会拦 .ps1，必须带 Bypass；token 走环境变量，避免进历史记录）：
    ```powershell
    cd <本仓库目录>
-   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\publish.ps1 -Token 'ghp_xxxx' -Repo 'dsh-growth-loop'
+   $env:GH_TOKEN = 'ghp_xxxx'   # 或从密码管理器读
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\publish.ps1 -Repo 'dsh-growth-loop'
    ```
    脚本会：校验 token → 建仓库（已存在则跳过）→ 逐个文件走 Contents API 上传 → 打印 Actions 地址。
 3. **手动跑一次**：打开 Actions → `daily-digest` → `Run workflow`。约 1 分钟出第一次 digest，并开一个 Issue。
 
 之后每天 00:30 UTC（08:30 北京时间）自动执行。第一次定时触发可能延迟几分钟，属正常。
+
+## Notion 同步
+
+每天除了写 digest，还会把各方向 Top 4 写进 Notion 数据库，每条带「能用来干什么 / 第一步 / 优先级」。
+
+- 需要的仓库 Secrets：`NOTION_TOKEN`（integration token，`ntn_...`）、`NOTION_DB`（数据库 id）。
+- 数据库字段固定：`项目 / 日期 / 方向 / 能用来干什么 / 第一步 / 优先级 / 状态 / 链接`。字段名改了要同步改 `scripts/collect.py` 的 `notion_props`。
+- 去重：同一天同一仓库只写一次（按 `owner/repo`，忽略星数）；跨天靠 `state/seen.json`。
+- 写入失败不会拖垮整个 job：`notion_req` 打警告后继续，digest 照常产出。
 
 ## 日常使用（本机取货）
 
@@ -53,5 +65,11 @@ curl.exe -s https://raw.githubusercontent.com/<owner>/dsh-growth-loop/main/diges
 
 ## 安全
 
-- PAT 只在 `publish.ps1` 的本次调用里用，不写入任何文件；公开仓库不提交它。
+- PAT 只在 `publish.ps1` 的本次调用里用，走 `$env:GH_TOKEN`，不进命令行历史、不写文件；公开仓库不提交它。
+- Notion token 只存在仓库 Secrets（`NOTION_TOKEN`），代码里只读环境变量。
+- **轮换**：
+  1. Notion → integration 设置 → `Regenerate token`，复制新值；
+  2. 本机 `py -3 tools/set-secrets.py --repo <owner>/dsh-growth-loop --token $env:GH_TOKEN --set NOTION_TOKEN=<新值> --set NOTION_DB=<数据库id>`；
+  3. Actions → `token-health` → `Run workflow`，绿了才算换完。
+- **月检**：`token-health` 每月 1 号跑一次 `--check-tokens`。token 失效时 job 失败，GitHub 会给仓库 owner 发邮件——这是轮换闹钟。
 - 公开仓库里 `profile/local-profile.md` 是刻意脱敏后的环境摘要，别往里加密码、路径里的用户名、token。
