@@ -326,25 +326,33 @@ def notion_existing_titles(db, token, today):
     return titles
 
 
+def notion_repo_key(title):
+    """Dedupe key: repo full_name, ignoring the cosmetic star label."""
+    return title.split(" ★")[0].strip()
+
+
 def notion_push(db, token, sections, today, limit, dry=False):
-    existing = set() if dry else notion_existing_titles(db, token, today)
+    existing = set() if dry else set(
+        notion_repo_key(t) for t in notion_existing_titles(db, token, today)
+    )
     made = 0
     for sec in sections:
         label = sec["topic"]["label"]
         for row in sec["rows"][:limit]:
             props = notion_props(label, row["item"], row["score"], today)
             title = props["项目"]["title"][0]["text"]["content"]
+            key = notion_repo_key(title)
             if dry:
                 print("[dry] %-18s | %s | %s" % (label, title, props["第一步"]["rich_text"][0]["text"]["content"]))
                 made += 1
                 continue
-            if title in existing:
+            if key in existing:
                 continue
             payload = {"parent": {"database_id": db}, "properties": props}
             res = notion_req("%s/pages" % NOTION_API, token, "POST", payload)
             if res and res.get("id"):
                 made += 1
-                existing.add(title)
+                existing.add(key)
             time.sleep(0.4)
     print("[notion] %s %d rows" % ("would push" if dry else "pushed", made))
     return made
