@@ -128,7 +128,7 @@ def score_item(item, keywords):
     return round(score, 1), hits
 
 
-def matches_require(item, require):
+def matches_require(item, require, require_min=1):
     if not require:
         return True
     text = " ".join(
@@ -141,7 +141,8 @@ def matches_require(item, require):
             ],
         )
     ).lower()
-    return any(term.lower() in text for term in require)
+    hits = sum(1 for term in require if term.lower() in text)
+    return hits >= max(1, int(require_min))
 
 
 def human_days(pushed):
@@ -445,7 +446,7 @@ def main():
             if name_require and not any(t.lower() in full.lower() for t in name_require):
                 st["name_rej"] += 1
                 continue
-            if not matches_require(item, topic.get("require")):
+            if not matches_require(item, topic.get("require"), topic.get("require_min", 1)):
                 st["require_rej"] += 1
                 continue
             score, hits = score_item(item, topic.get("keywords", []))
