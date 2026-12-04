@@ -47,6 +47,7 @@
       "max_stars": 40000,
       "keywords": ["token", "compress", "cache", "context", "kv", "context window"],
       "require": ["token", "context", "compress", "cache"],
+      "require_min": 2,
       "queries": [
         "context compression stars:>=100",
         "prompt caching stars:>=300"
