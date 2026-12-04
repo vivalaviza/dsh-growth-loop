@@ -270,7 +270,13 @@ def main():
             time.sleep(args.delay)
         rows = []
         for full, item in merged.items():
-            if int(item.get("stargazers_count") or 0) < int(topic.get("min_stars", 0)):
+            stars = int(item.get("stargazers_count") or 0)
+            if stars < int(topic.get("min_stars", 0)):
+                continue
+            if stars > int(topic.get("max_stars", 10 ** 9)):
+                continue
+            name_require = topic.get("name_require")
+            if name_require and not any(t.lower() in full.lower() for t in name_require):
                 continue
             if not matches_require(item, topic.get("require")):
                 continue
