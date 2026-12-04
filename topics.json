@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "dedupe_days": 10,
+  "top_per_topic": 5,
+  "index_limit": 30,
+  "watch": [
+    { "repo": "deepseek-ai/deepseek-harness", "note": "DSH 本体" },
+    { "repo": "Comfy-Org/ComfyUI", "note": "ComfyUI 本体" },
+    { "repo": "google-gemini/gemini-cli", "note": "Gemini CLI" },
+    { "repo": "ranxianglei/billion-context", "note": "上下文压缩插件" }
+  ],
+  "topics": [
+    {
+      "key": "comfyui",
+      "label": "ComfyUI 优化",
+      "action": "先读 README 与 issues，判断能否替换现有节点或降低显存；不直接覆盖 D:\\ComfyUI。",
+      "min_stars": 50,
+      "keywords": ["vram", "tiled", "speed", "fp8", "sage", "attention", "flux", "sdxl", "node", "manager", "cache"],
+      "require": ["comfyui", "comfy", "diffusion"],
+      "queries": [
+        "comfyui optimization stars:>=100",
+        "comfyui low vram stars:>=50"
+      ]
+    },
+    {
+      "key": "dsh",
+      "label": "DSH 插件与工作流",
+      "action": "看接口与权限要求；撞名工具先查本地 node_modules，再决定是否装。",
+      "min_stars": 2,
+      "keywords": ["plugin", "harness", "dsh", "session", "tool", "skill", "agent"],
+      "require": ["dsh", "deepseek"],
+      "queries": [
+        "deepseek harness stars:>=50",
+        "dsh plugin stars:>=3"
+      ]
+    },
+    {
+      "key": "token",
+      "label": "省 token / 上下文",
+      "action": "评估压缩率与信息损失，先在长会话副本上试，不直接换掉 billion-context。",
+      "min_stars": 100,
+      "keywords": ["token", "compress", "cache", "context", "kv", "context window"],
+      "require": ["token", "context", "compress", "cache"],
+      "queries": [
+        "context compression stars:>=100",
+        "prompt caching stars:>=300"
+      ]
+    },
+    {
+      "key": "autonomy",
+      "label": "自主性与记忆",
+      "action": "只摘规则和机制，写成 AGENTS.md 条目；不引整套框架进会话。",
+      "min_stars": 500,
+      "keywords": ["memory", "autonomous", "self", "plan", "skill", "subagent", "reflection"],
+      "require": ["memory", "agent", "autonomous", "subagent"],
+      "queries": [
+        "agent memory stars:>=1000",
+        "autonomous agent framework stars:>=1000"
+      ]
+    },
+    {
+      "key": "gptgemini",
+      "label": "GPT / Gemini 用法",
+      "action": "把可复用的提示词结构抄进本地提示词库；注意模型版本与配额差异。",
+      "min_stars": 200,
+      "keywords": ["gemini", "gpt", "prompt", "cli", "workflow", "reasoning"],
+      "require": ["gemini", "gpt", "prompt", "openai"],
+      "queries": [
+        "gemini cli stars:>=1000",
+        "\"prompt engineering\" stars:>=500"
+      ]
+    },
+    {
+      "key": "ppt",
+      "label": "学术 PPT",
+      "action": "对比 dashi-ppt 的产物；优先找能生成可编辑 pptx、支持模板与图表的。",
+      "min_stars": 50,
+      "keywords": ["ppt", "pptx", "slide", "presentation", "deck", "powerpoint"],
+      "require": ["ppt", "pptx", "slide", "presentation", "powerpoint"],
+      "queries": [
+        "presentation generation stars:>=300",
+        "pptx generation stars:>=50"
+      ]
+    },
+    {
+      "key": "learning",
+      "label": "自主学习 / 自我成长",
+      "action": "只取可执行方法（练习回路、复盘格式），落成规则卡，不写空泛愿景。",
+      "min_stars": 300,
+      "keywords": ["skill", "learn", "curriculum", "practice", "feedback", "memory"],
+      "require": ["learn", "spaced", "repetition", "study", "skill"],
+      "queries": [
+        "spaced repetition stars:>=300",
+        "self-learning agent stars:>=50"
+      ]
+    }
+  ]
+}
