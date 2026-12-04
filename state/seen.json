@@ -1,5 +1,194 @@
 {
- "items": {},
- "watch": {},
- "issues": {}
+ "issues": {
+  "2026-12-04": "1"
+ },
+ "items": {
+  "Azornes/Comfyui-Resolution-Master": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 74.7
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 108.7
+  },
+  "Graphify-Labs/graphify": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 99.3
+  },
+  "LibreChat-AI/LibreChat": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 105.2
+  },
+  "Paper2Poster/Paper2Poster": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 77.0
+  },
+  "Paritok-official/paritok-4b-v1": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 84.6
+  },
+  "Portwood-Global-Solutions/Portwood": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 63.3
+  },
+  "affaan-m/ECC": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 102.7
+  },
+  "ankitects/anki": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 79.3
+  },
+  "bytedance/deer-flow": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 96.2
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 104.0
+  },
+  "chengzeyi/Comfy-WaveSpeed": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 85.9
+  },
+  "deepseek-ai/deepseek-harness": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 113.8
+  },
+  "farion1231/cc-switch": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 105.4
+  },
+  "google-gemini/gemini-cli": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 97.5
+  },
+  "icip-cas/PPTAgent": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 92.3
+  },
+  "leeguooooo/claude-code-usage-bar": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 80.2
+  },
+  "microsoft/LLMLingua": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 88.7
+  },
+  "open-xml-templating/docxtemplater": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 78.8
+  },
+  "ranxianglei/billion-context": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 96.5
+  },
+  "router-for-me/CLIProxyAPI": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 100.3
+  },
+  "ruvnet/RuVector": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 81.1
+  },
+  "ruvnet/ruflo": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 102.0
+  },
+  "sickn33/agentic-awesome-skills": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 99.5
+  },
+  "snchimata/tokenfold": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 76.7
+  },
+  "sno-ai/sno-station": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 79.2
+  },
+  "sno-ai/sno-station-skills": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 72.2
+  },
+  "sunchaokun/PPT-Design-Skill": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 64.6
+  },
+  "tigerless-labs/autoharness": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 85.3
+  },
+  "tw93/Pake": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 100.7
+  },
+  "vizart-vj/ComfyUI-MiniMax-H3-LongMedia": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 71.4
+  },
+  "volcengine/OpenViking": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 98.6
+  },
+  "wjluoxiao/XB_ToolBox": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 63.1
+  },
+  "yolain/ComfyUI-Easy-Use": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 70.5
+  },
+  "zhayujie/CowAgent": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 105.2
+  }
+ },
+ "last_run": {
+  "new": 173,
+  "skipped": 2,
+  "topics": 7
+ },
+ "updated": "2026-12-04 19:10",
+ "watch": {
+  "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@841f76d",
+  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.72.0",
+  "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.218"
+ }
 }
