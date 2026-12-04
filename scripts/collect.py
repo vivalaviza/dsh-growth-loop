@@ -359,6 +359,28 @@ def notion_push(db, token, sections, today, limit, dry=False):
     return made
 
 
+def token_check(gh_token, notion_token, db):
+    """Validate both tokens. Non-zero exit makes GitHub Actions email the owner."""
+    ok = True
+    if gh_token:
+        user = gh_get("%s/user" % API, gh_token)
+        print("[gh] %s" % (("ok " + (user or {}).get("login", "")) if user else "FAIL"))
+        ok = ok and bool(user)
+    if notion_token and db:
+        me = notion_req("%s/users/me" % NOTION_API, notion_token)
+        if me and me.get("id"):
+            base = notion_req("%s/databases/%s" % (NOTION_API, db), notion_token)
+            print(
+                "[notion] bot=%s db=%s"
+                % (me.get("name"), "ok" if base else "FAIL")
+            )
+            ok = ok and bool(base)
+        else:
+            print("[notion] FAIL token")
+            ok = False
+    return ok
+
+
 def write_text(path, text):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
@@ -389,7 +411,16 @@ def main():
     ap.add_argument("--notion-dry", action="store_true", help="print Notion rows, write nothing")
     ap.add_argument("--notion-db", default="", help="override NOTION_DB")
     ap.add_argument("--notion-limit", type=int, default=4, help="rows per direction")
+    ap.add_argument("--check-tokens", action="store_true", help="validate tokens and exit")
     args = ap.parse_args()
+
+    if args.check_tokens:
+        ok = token_check(
+            os.environ.get("GITHUB_TOKEN") or "",
+            os.environ.get("NOTION_TOKEN") or "",
+            args.notion_db or os.environ.get("NOTION_DB") or "",
+        )
+        sys.exit(0 if ok else 1)
 
     token = os.environ.get("GITHUB_TOKEN") or ""
     repo_slug = os.environ.get("GITHUB_REPOSITORY") or ""
