@@ -3,17 +3,24 @@
 # UTF-8 .ps1 files without a BOM and fails to parse them.
 #
 # Usage (ExecutionPolicy bypass needed on default Windows):
-#   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\publish.ps1 `
-#       -Token 'ghp_xxx' -Repo 'dsh-growth-loop'
+#   $env:GH_TOKEN = (read it from a secret store, never type it inline)
+#   powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\publish.ps1
+#       [-Repo 'dsh-growth-loop'] [-Private]
 #
+# Token comes from $env:GH_TOKEN by default so it never lands in the
+# PowerShell history file. -Token still works for one-off runs.
 # The token is used only for this run; it is never written to disk.
 
 param(
-    [Parameter(Mandatory = $true)][string]$Token,
+    [string]$Token = $env:GH_TOKEN,
     [string]$Repo = 'dsh-growth-loop',
     [switch]$Private,
     [string]$Description = 'Daily GitHub curation digest for DSH / ComfyUI / token-saving / agent autonomy / academic PPT'
 )
+
+if ([string]::IsNullOrWhiteSpace($Token)) {
+    throw 'No token. Set $env:GH_TOKEN first, or pass -Token (avoid typing it into an interactive shell).'
+}
 
 $ErrorActionPreference = 'Stop'
 $RepoRoot = Split-Path -Parent $PSScriptRoot
