@@ -253,8 +253,11 @@ def main():
     sections = []
     new_items = []
     skipped = 0
+    diag = []
 
     for topic in cfg["topics"]:
+        st = {"merged": 0, "star_low": 0, "star_high": 0,
+              "name_rej": 0, "require_rej": 0, "dup": 0, "kept": 0}
         merged = {}
         for query in topic["queries"]:
             items = search_repos(query, token)
@@ -268,17 +271,22 @@ def main():
                 ):
                     merged[full] = item
             time.sleep(args.delay)
+        st["merged"] = len(merged)
         rows = []
         for full, item in merged.items():
             stars = int(item.get("stargazers_count") or 0)
             if stars < int(topic.get("min_stars", 0)):
+                st["star_low"] += 1
                 continue
             if stars > int(topic.get("max_stars", 10 ** 9)):
+                st["star_high"] += 1
                 continue
             name_require = topic.get("name_require")
             if name_require and not any(t.lower() in full.lower() for t in name_require):
+                st["name_rej"] += 1
                 continue
             if not matches_require(item, topic.get("require")):
+                st["require_rej"] += 1
                 continue
             score, hits = score_item(item, topic.get("keywords", []))
             record = seen.get(full)
@@ -286,8 +294,10 @@ def main():
                 last = parse_iso(record.get("last", "") + "T00:00:00Z")
                 recent = last and (now_cst() - last).days <= dedupe_days
                 if recent and score <= float(record.get("score", 0)) * 1.15:
+                    st["dup"] += 1
                     skipped += 1
                     continue
+            st["kept"] += 1
             rows.append({"item": item, "score": score, "hits": hits})
             if not record:
                 new_items.append(
@@ -297,6 +307,8 @@ def main():
                 )
         rows.sort(key=lambda r: r["score"], reverse=True)
         sections.append({"topic": topic, "rows": rows[:top_n], "total": len(rows)})
+        st["topic"] = topic
+        diag.append(st)
         for row in rows[:top_n]:
             full = row["item"]["full_name"]
             rec = seen.setdefault(full, {"first": today})
@@ -357,6 +369,60 @@ def main():
         if topic.get("action"):
             lines.append("> 建议：%s" % topic["action"])
             lines.append("")
+
+    # ---- config health check (read-only: never edits topics.json) ----
+    lines.append("## 配置体检")
+    lines.append("")
+    lines.append("| 方向 | 合并 | <min★ | >max★ | 名字不符 | require 未中 | 去重 | 入选 |")
+    lines.append("|---|---|---|---|---|---|---|---|")
+    for d in diag:
+        lines.append(
+            "| %s | %d | %d | %d | %d | %d | %d | %d |"
+            % (
+                d["topic"]["label"], d["merged"], d["star_low"], d["star_high"],
+                d["name_rej"], d["require_rej"], d["dup"], d["kept"],
+            )
+        )
+    lines.append("")
+    sugg = []
+    for d in diag:
+        t = d["topic"]
+        label = t["label"]
+        merged = d["merged"] or 1
+        if d["star_high"] and d["star_high"] / merged > 0.6:
+            sugg.append(
+                "- %s：被 max_stars=%s 砍掉 %d/%d（%.0f%%），考虑把 max_stars 上调到 %s"
+                % (label, t.get("max_stars"), d["star_high"], merged,
+                   d["star_high"] * 100.0 / merged, int(int(t.get("max_stars", 0)) * 1.5))
+            )
+        if d["require_rej"] / merged > 0.7:
+            sugg.append(
+                "- %s：require 未命中 %d/%d（%.0f%%），可能过严，考虑放宽 `require` 或加同义词"
+                % (label, d["require_rej"], merged, d["require_rej"] * 100.0 / merged)
+            )
+        if d["name_rej"] / merged > 0.7:
+            sugg.append(
+                "- %s：仓库名不符 %d/%d（%.0f%%），`name_require` 可能过窄"
+                % (label, d["name_rej"], merged, d["name_rej"] * 100.0 / merged)
+            )
+        if d["kept"] < 3:
+            sugg.append(
+                "- %s：入选仅 %d 条，候选偏少；可下调 min_stars（当前 %s）或补一条查询词"
+                % (label, d["kept"], t.get("min_stars"))
+            )
+        if d["kept"] > 40:
+            sugg.append(
+                "- %s：入选 %d 条偏多；可调高 min_stars（当前 %s）或收紧 keywords"
+                % (label, d["kept"], t.get("min_stars"))
+            )
+    lines.append("_只统计，不改配置；改动需人工确认后改 `topics.json`。_")
+    lines.append("")
+    if sugg:
+        for s in sugg:
+            lines.append(s)
+    else:
+        lines.append("- 各方向入选量在 3–40 区间，本轮无需调整。")
+    lines.append("")
 
     body = "\n".join(lines) + "\n"
     write_text(os.path.join(args.out, "%s.md" % today), body)
