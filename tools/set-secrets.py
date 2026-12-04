@@ -68,10 +68,12 @@ def main():
     pairs = []
     for pair in args.set:
         pairs.append((pair.partition("=")[0], pair.partition("=")[2]))
-    for name in args.set_env:
-        value = os.environ.get(name)
+    for arg in args.set_env:
+        name, _, envname = arg.partition("=")
+        envname = envname or name
+        value = os.environ.get(envname)
         if not value:
-            print("[skip] env %s is empty" % name, file=sys.stderr)
+            print("[skip] env %s is empty" % envname, file=sys.stderr)
             continue
         pairs.append((name, value))
 
