@@ -3,6 +3,11 @@
   "2026-12-04": "1"
  },
  "items": {
+  "1038lab/ComfyUI-MiniMax-Remover": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 30.5
+  },
   "Azornes/Comfyui-Resolution-Master": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -13,6 +18,26 @@
    "last": "2026-12-04",
    "score": 67.2
   },
+  "Cordux/ComfyUI-Wan2.2-workflow": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 29.0
+  },
+  "ExponentialML/ComfyUI_Native_DynamiCrafter": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 31.1
+  },
+  "HeyCubit/effortless": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 56.2
+  },
+  "HumanSignal/Adala": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 69.1
+  },
   "Kilo-Org/kilocode": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -22,6 +47,31 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 61.2
+  },
+  "Kyvin-Guan/markdownFly": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 56.2
+  },
+  "NanmiCoder/dsh-agent-teams": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 90.7
+  },
+  "NeoLi00/memX": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 43.4
+  },
+  "NirDiamant/Prompt_Engineering": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 79.0
+  },
+  "PC2005-cloud/dsh-pet": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 89.1
   },
   "Paper2Poster/Paper2Poster": {
    "first": "2026-12-04",
@@ -47,6 +97,21 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 58.0
+  },
+  "ShZhao27208/Aut_Sci_Write": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 50.8
+  },
+  "SqueezeAILab/KVQuant": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 55.8
+  },
+  "T-Auto/dsh-ops": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 88.3
   },
   "TencentCloud/TencentDB-Agent-Memory": {
    "first": "2026-12-04",
@@ -88,15 +153,35 @@
    "last": "2026-12-04",
    "score": 66.1
   },
+  "agentuniverse-ai/agentUniverse": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 66.0
+  },
+  "agno-agi/dash": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 50.3
+  },
   "ai-boost/awesome-prompts": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 84.7
   },
+  "ai-joe-git/ComfyUI-Intel-Arc-Clean-Install-Windows-venv-XPU-": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 26.8
+  },
   "aistudynow/Comfyui-HunyuanFoley": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 34.4
+  },
+  "aiwaves-cn/agents": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 57.3
   },
   "alirezarezvani/claude-skills": {
    "first": "2026-12-04",
@@ -123,6 +208,11 @@
    "last": "2026-12-04",
    "score": 94.0
   },
+  "brexhq/prompt-engineering": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 59.8
+  },
   "ccch1mneyyy/dsh-Go": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -148,10 +238,20 @@
    "last": "2026-12-04",
    "score": 59.2
   },
+  "deepseek-ai/DeepSeek-OCR": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 64.6
+  },
   "dsh-market/dsh-market": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 92.8
+  },
+  "dsh-tauri/deepseek-harness-desktop": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 86.0
   },
   "eddyzzl/imagegen-pptx-pipeline": {
    "first": "2026-12-04",
@@ -168,15 +268,45 @@
    "last": "2026-12-04",
    "score": 96.3
   },
+  "fangyuanopus/literature-report-ppt-builder": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 47.7
+  },
   "gastownhall/beads": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 84.3
   },
+  "ghostwright/ghost-os": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 44.8
+  },
+  "ghuntley/underclass": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 60.7
+  },
+  "gnuhpc/ppt-master-plus": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 49.6
+  },
+  "hexo-ai/sia": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 62.9
+  },
   "huangserva/3DCellForge": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 58.2
+  },
+  "humanlayer/12-factor-agents": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 59.3
   },
   "iOfficeAI/AionUi": {
    "first": "2026-12-04",
@@ -203,6 +333,11 @@
    "last": "2026-12-04",
    "score": 73.7
   },
+  "karanb192/cache-tax": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 63.2
+  },
   "kingcharleslzy-ai/dsh-purge": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -228,6 +363,16 @@
    "last": "2026-12-04",
    "score": 90.6
   },
+  "memodb-io/Acontext": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 40.1
+  },
+  "mercu-lore/-Multiple-Angle-Camera-Control": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 25.1
+  },
   "microsoft/LLMLingua": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -238,10 +383,25 @@
    "last": "2026-12-04",
    "score": 91.5
   },
+  "moltlaunch/cashclaw": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 43.1
+  },
+  "mukul975/Anthropic-Cybersecurity-Skills": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 78.3
+  },
   "no8d/ComfyUI-NO8D-controls": {
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 61.0
+  },
+  "officecli/officecli": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 51.6
   },
   "ojuschugh1/sqz": {
    "first": "2026-12-04",
@@ -288,6 +448,11 @@
    "last": "2026-12-04",
    "score": 45.0
   },
+  "sixtysevenlf/dsh-blender-plugin": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 89.6
+  },
   "snchimata/tokenfold": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -312,6 +477,11 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 64.6
+  },
+  "thinkingjimmy/Learning-Prompt": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 80.1
   },
   "tigerless-labs/autoharness": {
    "first": "2026-12-04",
@@ -343,6 +513,11 @@
    "last": "2026-12-04",
    "score": 63.1
   },
+  "yaojingang/yao-open-prompts": {
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "score": 64.6
+  },
   "yolain/ComfyUI-Easy-Use": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -355,11 +530,11 @@
   }
  },
  "last_run": {
-  "new": 98,
-  "skipped": 35,
+  "new": 63,
+  "skipped": 70,
   "topics": 7
  },
- "updated": "2026-12-04 19:45",
+ "updated": "2026-12-04 19:58",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@841f76d",
