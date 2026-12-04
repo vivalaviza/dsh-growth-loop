@@ -11,6 +11,7 @@ Needs pynacl:  py -3 -m pip install pynacl
 import argparse
 import base64
 import json
+import os
 import sys
 import urllib.request
 
@@ -48,12 +49,34 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True)
     ap.add_argument("--token", required=True)
-    ap.add_argument("--set", action="append", required=True, metavar="NAME=VALUE")
+    ap.add_argument(
+        "--set",
+        action="append",
+        default=[],
+        metavar="NAME=VALUE",
+        help="value on the command line (lands in shell history)",
+    )
+    ap.add_argument(
+        "--set-env",
+        action="append",
+        default=[],
+        metavar="NAME",
+        help="read the value from environment variable NAME instead",
+    )
     args = ap.parse_args()
 
-    pk = api("%s/repos/%s/actions/secrets/public-key" % (API, args.repo), args.token)
+    pairs = []
     for pair in args.set:
-        name, _, value = pair.partition("=")
+        pairs.append((pair.partition("=")[0], pair.partition("=")[2]))
+    for name in args.set_env:
+        value = os.environ.get(name)
+        if not value:
+            print("[skip] env %s is empty" % name, file=sys.stderr)
+            continue
+        pairs.append((name, value))
+
+    pk = api("%s/repos/%s/actions/secrets/public-key" % (API, args.repo), args.token)
+    for name, value in pairs:
         body = {"encrypted_value": encrypt(pk["key"], value), "key_id": pk["key_id"]}
         api(
             "%s/repos/%s/actions/secrets/%s" % (API, args.repo, name),
