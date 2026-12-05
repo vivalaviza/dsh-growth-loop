@@ -530,7 +530,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -665,11 +665,11 @@
   }
  },
  "last_run": {
-  "new": 7,
-  "skipped": 125,
+  "new": 0,
+  "skipped": 126,
   "topics": 7
  },
- "updated": "2026-12-04 20:04",
+ "updated": "2026-12-05 10:24",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@841f76d",
