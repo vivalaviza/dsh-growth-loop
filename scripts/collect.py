@@ -620,8 +620,16 @@ def main():
     lines.append("")
 
     body = "\n".join(lines) + "\n"
-    write_text(os.path.join(args.out, "%s.md" % today), body)
-    write_text(os.path.join(args.out, "latest.md"), body)
+    target = os.path.join(args.out, "%s.md" % today)
+    if total_new == 0 and os.path.exists(target):
+        # Re-run of the same day after a schedule retry: keep the earlier
+        # digest, do not overwrite it with an empty "nothing new" one.
+        with open(target, "r", encoding="utf-8") as fh:
+            write_text(os.path.join(args.out, "latest.md"), fh.read())
+        print("[skip] no new items; keeping existing digest for %s" % today)
+    else:
+        write_text(target, body)
+        write_text(os.path.join(args.out, "latest.md"), body)
     build_index(args.out, limit=int(cfg.get("index_limit", 30)))
 
     state["updated"] = now_cst().strftime("%Y-%m-%d %H:%M")
