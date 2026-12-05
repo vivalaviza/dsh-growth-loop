@@ -1,0 +1,35 @@
+name: schedule-guard
+
+# GitHub sometimes drops or delays a cron occurrence (first run of a new
+# repo, or scheduler backlog). At 09:00 CST, if today's digest is still
+# missing, dispatch daily-digest once. Idempotent: collect.py keeps the
+# first digest of the day and dedupes Notion rows by repo name.
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Rescue today's digest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          if [ -f "digest/$TODAY.md" ]; then
+            echo "digest/$TODAY.md already exists - nothing to rescue"
+          else
+            echo "digest/$TODAY.md missing - dispatching daily-digest"
+            gh workflow run daily-digest.yml --ref main
+          fi
