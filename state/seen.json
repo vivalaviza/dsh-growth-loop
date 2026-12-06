@@ -1,6 +1,7 @@
 {
  "issues": {
-  "2026-12-04": "1"
+  "2026-12-04": "1",
+  "2026-12-06": "3"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -192,6 +193,11 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 66.1
+  },
+  "agentrq/agentrq": {
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "score": 80.0
   },
   "agentuniverse-ai/agentUniverse": {
    "first": "2026-12-04",
@@ -530,7 +536,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -665,14 +671,14 @@
   }
  },
  "last_run": {
-  "new": 0,
+  "new": 1,
   "skipped": 126,
   "topics": 7
  },
- "updated": "2026-12-05 16:16",
+ "updated": "2026-12-06 16:00",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
-  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@841f76d",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@da0d984",
   "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.72.0",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.218"
  }
