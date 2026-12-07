@@ -536,7 +536,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -558,6 +558,11 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 85.7
+  },
+  "sci-m-wang/OpenCE": {
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "score": 42.5
   },
   "shiimizu/ComfyUI-TiledDiffusion": {
    "first": "2026-12-04",
@@ -675,11 +680,11 @@
   "skipped": 126,
   "topics": 7
  },
- "updated": "2026-12-06 16:00",
+ "updated": "2026-12-07 16:48",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@da0d984",
   "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.72.0",
-  "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.218"
+  "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
 }
