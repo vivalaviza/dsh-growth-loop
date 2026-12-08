@@ -496,8 +496,8 @@
   },
   "officecli/officecli": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 51.6
+   "last": "2026-12-08",
+   "score": 68.2
   },
   "ojuschugh1/sqz": {
    "first": "2026-12-04",
@@ -536,7 +536,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -676,15 +676,15 @@
   }
  },
  "last_run": {
-  "new": 1,
-  "skipped": 126,
+  "new": 0,
+  "skipped": 125,
   "topics": 7
  },
- "updated": "2026-12-07 16:48",
+ "updated": "2026-12-08 19:10",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@da0d984",
-  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.72.0",
+  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.72.1",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
 }
