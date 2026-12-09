@@ -1,7 +1,8 @@
 {
  "issues": {
   "2026-12-04": "1",
-  "2026-12-06": "3"
+  "2026-12-06": "3",
+  "2026-12-09": "4"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -78,6 +79,11 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 48.3
+  },
+  "Minglink/dsh-jailbreak-workflow": {
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "score": 89.9
   },
   "NanmiCoder/dsh-agent-teams": {
    "first": "2026-12-04",
@@ -536,7 +542,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -676,15 +682,15 @@
   }
  },
  "last_run": {
-  "new": 0,
+  "new": 1,
   "skipped": 125,
   "topics": 7
  },
- "updated": "2026-12-08 19:10",
+ "updated": "2026-12-09 19:53",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.47.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@da0d984",
-  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.72.1",
+  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.73.0",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
 }
