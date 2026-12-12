@@ -352,6 +352,11 @@
    "last": "2026-12-04",
    "score": 96.3
   },
+  "enclavum/otaku": {
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "score": 52.2
+  },
   "fangyuanopus/literature-report-ppt-builder": {
    "first": "2026-12-04",
    "last": "2026-12-04",
@@ -559,7 +564,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-11",
+   "last": "2026-12-12",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -699,14 +704,14 @@
   }
  },
  "last_run": {
-  "new": 2,
-  "skipped": 125,
+  "new": 1,
+  "skipped": 126,
   "topics": 7
  },
- "updated": "2026-12-11 23:37",
+ "updated": "2026-12-12 23:00",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.48.0",
-  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@741a7ae",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@bb6cdc3",
   "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.73.0",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
