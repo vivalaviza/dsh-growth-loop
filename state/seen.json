@@ -4,7 +4,8 @@
   "2026-12-06": "3",
   "2026-12-09": "4",
   "2026-12-10": "5",
-  "2026-12-11": "6"
+  "2026-12-11": "6",
+  "2026-12-13": "7"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -171,6 +172,11 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 91.4
+  },
+  "VoltAgent/claude-code-skills": {
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "score": 92.0
   },
   "Xu123-Bob/Baize": {
    "first": "2026-12-11",
@@ -564,7 +570,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-12",
+   "last": "2026-12-13",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -606,6 +612,11 @@
    "first": "2026-12-04",
    "last": "2026-12-04",
    "score": 76.7
+  },
+  "sno-ai/agent-skills": {
+   "first": "2026-12-13",
+   "last": "2026-12-13",
+   "score": 72.4
   },
   "sno-ai/sno-station": {
    "first": "2026-12-04",
@@ -704,11 +715,11 @@
   }
  },
  "last_run": {
-  "new": 1,
-  "skipped": 126,
+  "new": 2,
+  "skipped": 125,
   "topics": 7
  },
- "updated": "2026-12-12 23:00",
+ "updated": "2026-12-13 21:45",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.48.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@bb6cdc3",
