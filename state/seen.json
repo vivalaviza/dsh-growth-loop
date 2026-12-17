@@ -5,13 +5,14 @@
   "2026-12-09": "4",
   "2026-12-10": "5",
   "2026-12-11": "6",
-  "2026-12-13": "7"
+  "2026-12-13": "7",
+  "2026-12-17": "8"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 30.5
+   "last": "2026-12-17",
+   "score": 30.6
   },
   "Azornes/Comfyui-Resolution-Master": {
    "first": "2026-12-04",
@@ -20,8 +21,8 @@
   },
   "Codium-ai/AlphaCodium": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 49.2
+   "last": "2026-12-17",
+   "score": 74.2
   },
   "Context-Engine-AI/Context-Engine": {
    "first": "2026-12-04",
@@ -30,12 +31,12 @@
   },
   "Cordux/ComfyUI-Wan2.2-workflow": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 29.0
+   "last": "2026-12-17",
+   "score": 29.3
   },
   "ExponentialML/ComfyUI_Native_DynamiCrafter": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 31.1
   },
   "GARCH-QUANT/garch-nature-paper2ppt": {
@@ -55,8 +56,8 @@
   },
   "HumanSignal/Adala": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 69.1
+   "last": "2026-12-17",
+   "score": 68.4
   },
   "InternScience/SageAgent": {
    "first": "2026-12-04",
@@ -75,8 +76,8 @@
   },
   "Kyvin-Guan/markdownFly": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 56.2
+   "last": "2026-12-17",
+   "score": 54.2
   },
   "Meirtz/Awesome-Context-Engineering": {
    "first": "2026-12-04",
@@ -95,8 +96,8 @@
   },
   "NeoLi00/memX": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 43.4
+   "last": "2026-12-17",
+   "score": 43.0
   },
   "NirDiamant/Prompt_Engineering": {
    "first": "2026-12-04",
@@ -110,8 +111,8 @@
   },
   "PC2005-cloud/dsh-pet": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 89.1
+   "last": "2026-12-17",
+   "score": 88.6
   },
   "Paper2Poster/Paper2Poster": {
    "first": "2026-12-04",
@@ -145,13 +146,13 @@
   },
   "SqueezeAILab/KVQuant": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 55.8
   },
   "T-Auto/dsh-ops": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 88.3
+   "last": "2026-12-17",
+   "score": 88.5
   },
   "TencentCloud/TencentDB-Agent-Memory": {
    "first": "2026-12-04",
@@ -215,13 +216,13 @@
   },
   "agentrq/agentrq": {
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "score": 80.0
+   "last": "2026-12-17",
+   "score": 80.1
   },
   "agentuniverse-ai/agentUniverse": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 66.0
+   "last": "2026-12-17",
+   "score": 64.1
   },
   "agno-agi/dash": {
    "first": "2026-12-04",
@@ -235,7 +236,7 @@
   },
   "ai-joe-git/ComfyUI-Intel-Arc-Clean-Install-Windows-venv-XPU-": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 26.8
   },
   "aistudynow/Comfyui-HunyuanFoley": {
@@ -280,7 +281,7 @@
   },
   "brexhq/prompt-engineering": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 59.8
   },
   "ccch1mneyyy/dsh-Go": {
@@ -330,8 +331,8 @@
   },
   "deepseek-ai/dsh-superagent-prototype": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 85.4
+   "last": "2026-12-17",
+   "score": 83.8
   },
   "dsh-market/dsh-market": {
    "first": "2026-12-04",
@@ -340,8 +341,8 @@
   },
   "dsh-tauri/deepseek-harness-desktop": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 86.0
+   "last": "2026-12-17",
+   "score": 85.9
   },
   "eddyzzl/imagegen-pptx-pipeline": {
    "first": "2026-12-04",
@@ -365,13 +366,18 @@
   },
   "fangyuanopus/literature-report-ppt-builder": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 47.7
+   "last": "2026-12-17",
+   "score": 46.1
   },
   "flyer-Li/paper-analyst": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 41.2
+   "last": "2026-12-17",
+   "score": 41.3
+  },
+  "future-agi/omega": {
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "score": 75.3
   },
   "gastownhall/beads": {
    "first": "2026-12-04",
@@ -390,22 +396,22 @@
   },
   "gnuhpc/ppt-master-plus": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 49.6
+   "last": "2026-12-17",
+   "score": 48.0
   },
   "hexo-ai/sia": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 62.9
+   "last": "2026-12-17",
+   "score": 61.1
   },
   "huangserva/3DCellForge": {
    "first": "2026-12-04",
-   "last": "2026-12-16",
-   "score": 56.5
+   "last": "2026-12-17",
+   "score": 72.2
   },
   "humanlayer/12-factor-agents": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 59.3
   },
   "iOfficeAI/AionUi": {
@@ -475,12 +481,12 @@
   },
   "memodb-io/Acontext": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 40.1
+   "last": "2026-12-17",
+   "score": 38.3
   },
   "mercu-lore/-Multiple-Angle-Camera-Control": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 25.1
   },
   "messkan/prompt-cache": {
@@ -510,7 +516,7 @@
   },
   "moltlaunch/cashclaw": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 43.1
   },
   "mralexivy/AutoMode": {
@@ -555,12 +561,12 @@
   },
   "promptslab/Promptify": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 56.0
   },
   "quantumaikr/quant.cpp": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 55.4
   },
   "ranxianglei/billion-context": {
@@ -645,7 +651,7 @@
   },
   "thu-coai/Glyph": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 51.5
   },
   "tigerless-labs/autoharness": {
@@ -660,7 +666,7 @@
   },
   "trigaten/Learn_Prompting": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 56.1
   },
   "usewhale/Whale": {
@@ -680,8 +686,8 @@
   },
   "wilpel/caveman-compression": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 48.7
+   "last": "2026-12-17",
+   "score": 48.8
   },
   "wjluoxiao/XB_ToolBox": {
    "first": "2026-12-04",
@@ -690,13 +696,13 @@
   },
   "yaojingang/yao-open-prompts": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 64.6
+   "last": "2026-12-17",
+   "score": 62.9
   },
   "yjh051108/dsh-routing-suite": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 84.3
+   "last": "2026-12-17",
+   "score": 82.4
   },
   "yolain/ComfyUI-Easy-Use": {
    "first": "2026-12-04",
@@ -710,16 +716,16 @@
   },
   "zszszszsz/.config": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-17",
    "score": 55.0
   }
  },
  "last_run": {
-  "new": 0,
-  "skipped": 45,
+  "new": 1,
+  "skipped": 78,
   "topics": 7
  },
- "updated": "2026-12-16 19:53",
+ "updated": "2026-12-17 14:25",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@d87fa15",
