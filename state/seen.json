@@ -41,8 +41,8 @@
   },
   "GARCH-QUANT/garch-nature-paper2ppt": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 39.5
+   "last": "2026-12-18",
+   "score": 39.9
   },
   "H-mmer/pentest-agents": {
    "first": "2026-12-04",
@@ -61,8 +61,8 @@
   },
   "InternScience/SageAgent": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 50.8
+   "last": "2026-12-18",
+   "score": 48.9
   },
   "Kilo-Org/kilocode": {
    "first": "2026-12-04",
@@ -81,7 +81,7 @@
   },
   "Meirtz/Awesome-Context-Engineering": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 48.3
   },
   "Minglink/dsh-jailbreak-workflow": {
@@ -106,8 +106,8 @@
   },
   "OpenGVLab/VideoChat-Flash": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 50.1
+   "last": "2026-12-18",
+   "score": 48.1
   },
   "PC2005-cloud/dsh-pet": {
    "first": "2026-12-04",
@@ -166,7 +166,7 @@
   },
   "TransformerOptimus/SuperAGI": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 57.0
   },
   "VoltAgent/awesome-agent-skills": {
@@ -186,7 +186,7 @@
   },
   "YihangChen-ee/HAC": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 42.6
   },
   "ZeroLu/awesome-nanobanana-pro": {
@@ -246,7 +246,7 @@
   },
   "aiwaves-cn/agents": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 57.3
   },
   "alirezarezvani/claude-skills": {
@@ -301,8 +301,8 @@
   },
   "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 48.3
+   "last": "2026-12-18",
+   "score": 48.4
   },
   "cnighswonger/claude-code-cache-fix": {
    "first": "2026-12-04",
@@ -316,7 +316,7 @@
   },
   "daveshap/ACE_Framework": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 4.1
   },
   "deathcats4/scholar-ppt-cn": {
@@ -426,7 +426,7 @@
   },
   "jasontang-ai/Context-Engineering": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 53.6
   },
   "jiwoochris/artex-global": {
@@ -476,7 +476,7 @@
   },
   "marv1nnnnn/llm-min.txt": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 46.0
   },
   "memodb-io/Acontext": {
@@ -501,7 +501,7 @@
   },
   "microsoft/promptbase": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 51.2
   },
   "mksglu/context-mode": {
@@ -511,8 +511,8 @@
   },
   "mmparko/dsh-purge": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 81.4
+   "last": "2026-12-18",
+   "score": 80.0
   },
   "moltlaunch/cashclaw": {
    "first": "2026-12-04",
@@ -576,12 +576,12 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-14",
+   "last": "2026-12-18",
    "score": -2.9
   },
   "rezoo/movis": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-18",
    "score": 38.4
   },
   "rohitg00/agentmemory": {
@@ -721,15 +721,15 @@
   }
  },
  "last_run": {
-  "new": 1,
-  "skipped": 78,
+  "new": 0,
+  "skipped": 112,
   "topics": 7
  },
- "updated": "2026-12-17 14:25",
+ "updated": "2026-12-18 13:46",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
-  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@d87fa15",
-  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.74.0",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@9e7a095",
+  "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.74.1",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
 }
