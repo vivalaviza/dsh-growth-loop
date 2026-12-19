@@ -6,7 +6,8 @@
   "2026-12-10": "5",
   "2026-12-11": "6",
   "2026-12-13": "7",
-  "2026-12-17": "8"
+  "2026-12-17": "8",
+  "2026-12-19": "9"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -128,6 +129,11 @@
    "first": "2026-12-04",
    "last": "2026-12-16",
    "score": 63.4
+  },
+  "QwenLM/qwen-code": {
+   "first": "2026-12-19",
+   "last": "2026-12-19",
+   "score": 91.0
   },
   "ReflexioAI/reflexio": {
    "first": "2026-12-04",
@@ -536,8 +542,8 @@
   },
   "officecli/officecli": {
    "first": "2026-12-04",
-   "last": "2026-12-08",
-   "score": 68.2
+   "last": "2026-12-19",
+   "score": 66.8
   },
   "ojuschugh1/sqz": {
    "first": "2026-12-04",
@@ -576,7 +582,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -611,8 +617,8 @@
   },
   "sixtysevenlf/dsh-blender-plugin": {
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "score": 89.6
+   "last": "2026-12-19",
+   "score": 89.8
   },
   "snchimata/tokenfold": {
    "first": "2026-12-04",
@@ -721,11 +727,11 @@
   }
  },
  "last_run": {
-  "new": 0,
-  "skipped": 112,
+  "new": 1,
+  "skipped": 123,
   "topics": 7
  },
- "updated": "2026-12-18 13:46",
+ "updated": "2026-12-19 13:37",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@9e7a095",
