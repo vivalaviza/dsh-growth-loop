@@ -7,7 +7,8 @@
   "2026-12-11": "6",
   "2026-12-13": "7",
   "2026-12-17": "8",
-  "2026-12-19": "9"
+  "2026-12-19": "9",
+  "2026-12-20": "10"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -65,6 +66,11 @@
    "last": "2026-12-18",
    "score": 48.9
   },
+  "Johnson-Durui/Companion-Space": {
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "score": 66.3
+  },
   "Kilo-Org/kilocode": {
    "first": "2026-12-04",
    "last": "2026-12-16",
@@ -87,8 +93,8 @@
   },
   "Minglink/dsh-jailbreak-workflow": {
    "first": "2026-12-09",
-   "last": "2026-12-09",
-   "score": 89.9
+   "last": "2026-12-20",
+   "score": 90.5
   },
   "NanmiCoder/dsh-agent-teams": {
    "first": "2026-12-04",
@@ -169,6 +175,11 @@
    "first": "2026-12-04",
    "last": "2026-12-16",
    "score": 55.6
+  },
+  "ThetaCursed/Illustrious-NoobAI-Style-Explorer": {
+   "first": "2026-12-20",
+   "last": "2026-12-20",
+   "score": 30.5
   },
   "TransformerOptimus/SuperAGI": {
    "first": "2026-12-04",
@@ -582,7 +593,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -727,11 +738,11 @@
   }
  },
  "last_run": {
-  "new": 1,
-  "skipped": 123,
+  "new": 2,
+  "skipped": 124,
   "topics": 7
  },
- "updated": "2026-12-19 13:37",
+ "updated": "2026-12-20 13:30",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@9e7a095",
