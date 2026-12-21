@@ -8,7 +8,8 @@
   "2026-12-13": "7",
   "2026-12-17": "8",
   "2026-12-19": "9",
-  "2026-12-20": "10"
+  "2026-12-20": "10",
+  "2026-12-21": "11"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -153,8 +154,8 @@
   },
   "ShZhao27208/Aut_Sci_Write": {
    "first": "2026-12-04",
-   "last": "2026-12-10",
-   "score": 66.9
+   "last": "2026-12-21",
+   "score": 66.0
   },
   "SqueezeAILab/KVQuant": {
    "first": "2026-12-04",
@@ -543,8 +544,8 @@
   },
   "mukul975/Anthropic-Cybersecurity-Skills": {
    "first": "2026-12-04",
-   "last": "2026-12-10",
-   "score": 91.9
+   "last": "2026-12-21",
+   "score": 90.4
   },
   "no8d/ComfyUI-NO8D-controls": {
    "first": "2026-12-04",
@@ -593,7 +594,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-20",
+   "last": "2026-12-21",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -711,6 +712,11 @@
    "last": "2026-12-16",
    "score": 63.6
   },
+  "xerj-org/xerj": {
+   "first": "2026-12-21",
+   "last": "2026-12-21",
+   "score": 84.4
+  },
   "yaojingang/yao-open-prompts": {
    "first": "2026-12-04",
    "last": "2026-12-17",
@@ -738,11 +744,11 @@
   }
  },
  "last_run": {
-  "new": 2,
+  "new": 1,
   "skipped": 124,
   "topics": 7
  },
- "updated": "2026-12-20 13:30",
+ "updated": "2026-12-21 14:05",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@9e7a095",
