@@ -9,7 +9,8 @@
   "2026-12-17": "8",
   "2026-12-19": "9",
   "2026-12-20": "10",
-  "2026-12-21": "11"
+  "2026-12-21": "11",
+  "2026-12-22": "12"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -117,6 +118,11 @@
    "last": "2026-12-18",
    "score": 48.1
   },
+  "OthersideAI/self-operating-computer": {
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "score": 85.2
+  },
   "PC2005-cloud/dsh-pet": {
    "first": "2026-12-04",
    "last": "2026-12-17",
@@ -199,7 +205,7 @@
   },
   "Xu123-Bob/Baize": {
    "first": "2026-12-11",
-   "last": "2026-12-11",
+   "last": "2026-12-22",
    "score": 70.6
   },
   "YihangChen-ee/HAC": {
@@ -594,7 +600,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -745,10 +751,10 @@
  },
  "last_run": {
   "new": 1,
-  "skipped": 124,
+  "skipped": 125,
   "topics": 7
  },
- "updated": "2026-12-21 14:05",
+ "updated": "2026-12-22 14:57",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@9e7a095",
