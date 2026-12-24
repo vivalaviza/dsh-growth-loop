@@ -201,8 +201,8 @@
   },
   "VoltAgent/claude-code-skills": {
    "first": "2026-12-13",
-   "last": "2026-12-13",
-   "score": 92.0
+   "last": "2026-12-24",
+   "score": 91.7
   },
   "Xu123-Bob/Baize": {
    "first": "2026-12-11",
@@ -291,8 +291,8 @@
   },
   "artcc/freelingo": {
    "first": "2026-12-11",
-   "last": "2026-12-11",
-   "score": 67.7
+   "last": "2026-12-24",
+   "score": 68.2
   },
   "awesome-dsh-plugin/awesome-dsh-plugin": {
    "first": "2026-12-04",
@@ -606,7 +606,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -651,7 +651,7 @@
   },
   "sno-ai/agent-skills": {
    "first": "2026-12-13",
-   "last": "2026-12-13",
+   "last": "2026-12-24",
    "score": 72.4
   },
   "sno-ai/sno-station": {
@@ -761,14 +761,14 @@
   }
  },
  "last_run": {
-  "new": 2,
+  "new": 0,
   "skipped": 125,
   "topics": 7
  },
- "updated": "2026-12-23 14:25",
+ "updated": "2026-12-24 14:35",
  "watch": {
-  "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.49.0",
-  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@9e7a095",
+  "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@e018ed8",
   "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.74.1",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
