@@ -11,7 +11,8 @@
   "2026-12-20": "10",
   "2026-12-21": "11",
   "2026-12-22": "12",
-  "2026-12-23": "13"
+  "2026-12-23": "13",
+  "2026-12-26": "14"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -93,6 +94,11 @@
    "first": "2026-12-04",
    "last": "2026-12-18",
    "score": 48.3
+  },
+  "Minglink/dsh-infinite-gen-n": {
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "score": 83.0
   },
   "Minglink/dsh-jailbreak-workflow": {
    "first": "2026-12-09",
@@ -489,6 +495,11 @@
    "last": "2026-12-16",
    "score": 60.9
   },
+  "lonecatone23/ComfyUI_LC123_nodes": {
+   "first": "2026-12-26",
+   "last": "2026-12-26",
+   "score": 72.7
+  },
   "luguoli/ComfyUI-Qwen-Image-Integrated-KSampler": {
    "first": "2026-12-04",
    "last": "2026-12-16",
@@ -606,7 +617,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-25",
+   "last": "2026-12-26",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -761,11 +772,11 @@
   }
  },
  "last_run": {
-  "new": 0,
-  "skipped": 128,
+  "new": 2,
+  "skipped": 126,
   "topics": 7
  },
- "updated": "2026-12-25 14:47",
+ "updated": "2026-12-26 14:29",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@e018ed8",
