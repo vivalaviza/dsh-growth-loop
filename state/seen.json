@@ -17,7 +17,7 @@
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 30.6
   },
   "Azornes/Comfyui-Resolution-Master": {
@@ -37,18 +37,18 @@
   },
   "Cordux/ComfyUI-Wan2.2-workflow": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 29.3
+   "last": "2026-12-29",
+   "score": 29.5
   },
   "ExponentialML/ComfyUI_Native_DynamiCrafter": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 31.1
   },
   "GARCH-QUANT/garch-nature-paper2ppt": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 39.9
+   "last": "2026-12-29",
+   "score": 40.2
   },
   "H-mmer/pentest-agents": {
    "first": "2026-12-04",
@@ -62,8 +62,8 @@
   },
   "HumanSignal/Adala": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 68.4
+   "last": "2026-12-29",
+   "score": 69.6
   },
   "InternScience/SageAgent": {
    "first": "2026-12-04",
@@ -112,7 +112,7 @@
   },
   "NeoLi00/memX": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 43.0
   },
   "NirDiamant/Prompt_Engineering": {
@@ -132,8 +132,8 @@
   },
   "PC2005-cloud/dsh-pet": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 88.6
+   "last": "2026-12-29",
+   "score": 89.4
   },
   "Paper2Poster/Paper2Poster": {
    "first": "2026-12-04",
@@ -172,7 +172,7 @@
   },
   "SqueezeAILab/KVQuant": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 55.8
   },
   "T-Auto/dsh-ops": {
@@ -237,8 +237,8 @@
   },
   "agentjido/jido": {
    "first": "2026-12-04",
-   "last": "2026-12-16",
-   "score": 70.4
+   "last": "2026-12-29",
+   "score": 70.5
   },
   "agentrhq/webcmd": {
    "first": "2026-12-04",
@@ -252,8 +252,8 @@
   },
   "agentuniverse-ai/agentUniverse": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 64.1
+   "last": "2026-12-29",
+   "score": 62.4
   },
   "agno-agi/dash": {
    "first": "2026-12-04",
@@ -267,7 +267,7 @@
   },
   "ai-joe-git/ComfyUI-Intel-Arc-Clean-Install-Windows-venv-XPU-": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 26.8
   },
   "aistudynow/Comfyui-HunyuanFoley": {
@@ -277,7 +277,7 @@
   },
   "aiwaves-cn/agents": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
+   "last": "2026-12-29",
    "score": 57.3
   },
   "alirezarezvani/claude-skills": {
@@ -312,7 +312,7 @@
   },
   "brexhq/prompt-engineering": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 59.8
   },
   "ccch1mneyyy/dsh-Go": {
@@ -362,8 +362,8 @@
   },
   "deepseek-ai/dsh-superagent-prototype": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 83.8
+   "last": "2026-12-29",
+   "score": 82.1
   },
   "dsh-market/dsh-market": {
    "first": "2026-12-04",
@@ -372,7 +372,7 @@
   },
   "dsh-tauri/deepseek-harness-desktop": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 85.9
   },
   "eddyzzl/imagegen-pptx-pipeline": {
@@ -397,12 +397,12 @@
   },
   "fangyuanopus/literature-report-ppt-builder": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 46.1
+   "last": "2026-12-29",
+   "score": 44.4
   },
   "flyer-Li/paper-analyst": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 41.3
   },
   "future-agi/omega": {
@@ -417,7 +417,7 @@
   },
   "ghostwright/ghost-os": {
    "first": "2026-12-04",
-   "last": "2026-12-16",
+   "last": "2026-12-29",
    "score": 44.8
   },
   "ghuntley/underclass": {
@@ -427,13 +427,13 @@
   },
   "gnuhpc/ppt-master-plus": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 48.0
+   "last": "2026-12-29",
+   "score": 46.5
   },
   "hexo-ai/sia": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 61.1
+   "last": "2026-12-29",
+   "score": 59.4
   },
   "huangserva/3DCellForge": {
    "first": "2026-12-04",
@@ -457,8 +457,8 @@
   },
   "jasontang-ai/Context-Engineering": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 53.6
+   "last": "2026-12-29",
+   "score": 53.7
   },
   "jiwoochris/artex-global": {
    "first": "2026-12-04",
@@ -517,12 +517,12 @@
   },
   "memodb-io/Acontext": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 38.3
+   "last": "2026-12-29",
+   "score": 36.5
   },
   "mercu-lore/-Multiple-Angle-Camera-Control": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 25.1
   },
   "messkan/prompt-cache": {
@@ -547,12 +547,12 @@
   },
   "mmparko/dsh-purge": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 80.0
+   "last": "2026-12-29",
+   "score": 78.6
   },
   "moltlaunch/cashclaw": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 43.1
   },
   "mralexivy/AutoMode": {
@@ -602,12 +602,12 @@
   },
   "promptslab/Promptify": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 56.0
   },
   "quantumaikr/quant.cpp": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 55.4
   },
   "ranxianglei/billion-context": {
@@ -622,7 +622,7 @@
   },
   "rezoo/movis": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
+   "last": "2026-12-29",
    "score": 38.4
   },
   "rohitg00/agentmemory": {
@@ -692,7 +692,7 @@
   },
   "thu-coai/Glyph": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 51.5
   },
   "tigerless-labs/autoharness": {
@@ -707,7 +707,7 @@
   },
   "trigaten/Learn_Prompting": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 56.1
   },
   "usewhale/Whale": {
@@ -727,7 +727,7 @@
   },
   "wilpel/caveman-compression": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2026-12-29",
    "score": 48.8
   },
   "wjluoxiao/XB_ToolBox": {
@@ -742,13 +742,13 @@
   },
   "yaojingang/yao-open-prompts": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 62.9
+   "last": "2026-12-29",
+   "score": 61.2
   },
   "yjh051108/dsh-routing-suite": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 82.4
+   "last": "2026-12-29",
+   "score": 80.5
   },
   "yolain/ComfyUI-Easy-Use": {
    "first": "2026-12-04",
@@ -767,16 +767,16 @@
   },
   "zszszszsz/.config": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 55.0
+   "last": "2026-12-29",
+   "score": 55.1
   }
  },
  "last_run": {
   "new": 0,
-  "skipped": 64,
+  "skipped": 87,
   "topics": 7
  },
- "updated": "2026-12-28 15:15",
+ "updated": "2026-12-29 15:34",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@a27af8b",

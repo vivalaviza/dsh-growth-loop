@@ -1,6 +1,6 @@
-# 每日增长摘要 · 2026-12-28
+# 每日增长摘要 · 2026-12-29
 
-> 自动生成 15:15 (Asia/Shanghai) · 7 个方向 · 新上榜 0 条 / 去重跳过 64 条
+> 自动生成 15:34 (Asia/Shanghai) · 7 个方向 · 新上榜 0 条 / 去重跳过 87 条
 > 落地前先读该仓库 README；本文件只做筛选，不代表可用。
 
 ## 上游更新
@@ -12,106 +12,104 @@
 
 ## 1. ComfyUI 优化
 
-1. **[wjluoxiao/XB_ToolBox](https://github.com/wjluoxiao/XB_ToolBox)** ★524 · 今天更新 · `node`
-   XB_ToolBox: An easy-to-use ComfyUI custom node suite that streamlines workflow generation. Featuring exclus...
-2. **[no8d/ComfyUI-NO8D-controls](https://github.com/no8d/ComfyUI-NO8D-controls)** ★330 · 今天更新 · `node`
-   This is a set of high-efficiency custom nodes covering prompt writing to final image generation. By optimiz...
-3. **[shiimizu/ComfyUI-TiledDiffusion](https://github.com/shiimizu/ComfyUI-TiledDiffusion)** ★548 · 649 天前更新 · `vram` · `tiled`
-   Tiled Diffusion, MultiDiffusion, Mixture of Diffusers, and optimized VAE
-4. **[luguoli/ComfyUI-Qwen-Image-Integrated-KSampler](https://github.com/luguoli/ComfyUI-Qwen-Image-Integrated-KSampler)** ★245 · 373 天前更新 · `vram` · `node`
-   Qwen Image Integrated KSampler, intelligent multimodal sampler, support Z-Image, optimizes official offset ...
-5. **[aistudynow/Comfyui-HunyuanFoley](https://github.com/aistudynow/Comfyui-HunyuanFoley)** ★64 · 470 天前更新 · `vram` · `node`
-   Comfyui Nodes HunyuanVideo-Foley Low Vram: Multimodal Diffusion with Representation Alignment for High-Fide...
+1. **[ExponentialML/ComfyUI_Native_DynamiCrafter](https://github.com/ExponentialML/ComfyUI_Native_DynamiCrafter)** ★114 · 934 天前更新 · `node`
+   DynamiCrafter that works natively with ComfyUI's nodes, optimizations, and more.
+2. **[1038lab/ComfyUI-MiniMax-Remover](https://github.com/1038lab/ComfyUI-MiniMax-Remover)** ★102 · 549 天前更新 · `node`
+   ComfyUI-MiniMax-Remover is a custom node for ComfyUI that enables fast and efficient object removal using m...
+3. **[Cordux/ComfyUI-Wan2.2-workflow](https://github.com/Cordux/ComfyUI-Wan2.2-workflow)** ★81 · 336 天前更新 · `vram`
+   A ComfyUI Workflow for low vram users
+4. **[ai-joe-git/ComfyUI-Intel-Arc-Clean-Install-Windows-venv-XPU-](https://github.com/ai-joe-git/ComfyUI-Intel-Arc-Clean-Install-Windows-venv-XPU-)** ★161 · 321 天前更新
+   Fully automated installation scripts for ComfyUI optimized for Intel Arc GPUs (A-Series) and Intel Core Ult...
+5. **[mercu-lore/-Multiple-Angle-Camera-Control](https://github.com/mercu-lore/-Multiple-Angle-Camera-Control)** ★114 · 405 天前更新
+   Advanced camera control prompt generator for ComfyUI, optimized for dx8152's MultiAngle LoRA. Simplifies mu...
 
 > 建议：先读 README 与 issues，判断能否替换现有节点或降低显存；不直接覆盖 D:\ComfyUI。
 
 ## 2. DSH 插件与工作流
 
-1. **[awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)** ★27.2k · 今天更新 · `plugin` · `harness` · `dsh`
-   A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
-2. **[bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context)** ★5.8k · 今天更新 · `plugin` · `harness` · `dsh` · `agent`
-   DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and ...
-3. **[dsh-market/dsh-market](https://github.com/dsh-market/dsh-market)** ★15.6k · 今天更新 · `plugin` · `harness` · `dsh`
-   The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场
-4. **[zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web)** ★10.9k · 今天更新 · `plugin` · `harness` · `dsh`
-   DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem...
-5. **[NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)** ★3.5k · 5 天前更新 · `plugin` · `harness` · `dsh` · `agent`
-   DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugi...
+1. **[PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet)** ★7.5k · 昨天更新 · `plugin` · `harness` · `dsh`
+   DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物
+2. **[dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop)** ★3.8k · 今天更新 · `plugin` · `harness` · `dsh`
+   DSH Tauri 桌面版 | Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.
+3. **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ★25.9k · 55 天前更新 · `dsh` · `agent`
+   Towards a More Autonomous Agent System
+4. **[yjh051108/dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** ★6.7k · 101 天前更新 · `plugin` · `harness` · `dsh` · `agent`
+   dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware...
+5. **[mmparko/dsh-purge](https://github.com/mmparko/dsh-purge)** ★7.6k · 77 天前更新 · `plugin` · `harness` · `dsh`
+   DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 ...
 
 > 建议：看接口与权限要求；撞名工具先查本地 node_modules，再决定是否装。
 
 ## 3. 省 token / 上下文
 
-1. **[karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods)** ★1.2k · 今天更新 · `cache` · `context`
-   10,000+ Claude Code mods, with what each one can access before you install it. Context and usage meters, pr...
-2. **[ojuschugh1/sqz](https://github.com/ojuschugh1/sqz)** ★687 · 45 天前更新 · `token` · `compress` · `context`
-   Context compression for AI coding agents: compresses tool output before it enters the model, dedups repeats...
-3. **[deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR)** ★24.3k · 335 天前更新 · `compress` · `context`
-   Contexts Optical Compression
-4. **[Context-Engine-AI/Context-Engine](https://github.com/Context-Engine-AI/Context-Engine)** ★400 · 32 天前更新 · `compress` · `context`
-   Context-Engine MCP - Agentic Context Compression Suite
-5. **[usewhale/Whale](https://github.com/usewhale/Whale)** ★903 · 74 天前更新 · `cache` · `context`
-   Whale — blazingly fast, terminal-first AI coding agent for DeepSeek. ~98% prompt cache hit rate, 1M context...
+1. **[SqueezeAILab/KVQuant](https://github.com/SqueezeAILab/KVQuant)** ★438 · 867 天前更新 · `compress` · `cache` · `context` · `kv`
+   [NeurIPS 2024] KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization
+2. **[quantumaikr/quant.cpp](https://github.com/quantumaikr/quant.cpp)** ★406 · 246 天前更新 · `compress` · `cache` · `context` · `kv`
+   LLM inference with 7x longer context. Pure C, zero dependencies. Lossless KV cache compression + single-hea...
+3. **[zszszszsz/.config](https://github.com/zszszszsz/.config)** ★383 · 1180 天前更新 · `token` · `compress` · `cache` · `context`
+   # # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_C...
+4. **[thu-coai/Glyph](https://github.com/thu-coai/Glyph)** ★612 · 419 天前更新 · `compress` · `context` · `context window`
+   Official Repository for "Glyph: Scaling Context Windows via Visual-Text Compression"
+5. **[wilpel/caveman-compression](https://github.com/wilpel/caveman-compression)** ★1.1k · 390 天前更新 · `compress` · `context`
+   Caveman Compression is a semantic compression method for LLM contexts. It removes predictable grammar while...
 
 > 建议：评估压缩率与信息损失，先在长会话副本上试，不直接换掉 billion-context。
 
 ## 4. 自主性与记忆
 
-1. **[gastownhall/beads](https://github.com/gastownhall/beads)** ★29.9k · 今天更新 · `memory`
-   Beads - A memory upgrade for your coding agent
-2. **[future-agi/omega](https://github.com/future-agi/omega)** ★6.9k · 今天更新 · `autonomous` · `self`
-   Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams...
-3. **[agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)** ★20.2k · 今天更新 · `autonomous`
-   Agent Zero AI framework
-4. **[elizaOS/eliza](https://github.com/elizaOS/eliza)** ★20.0k · 2 天前更新 · `autonomous`
-   Open source agentic operating system
-5. **[jiwoochris/artex-global](https://github.com/jiwoochris/artex-global)** ★6.9k · 38 天前更新 · `autonomous`
-   Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, swi...
+1. **[agentjido/jido](https://github.com/agentjido/jido)** ★2.0k · 今天更新 · `autonomous`
+   🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.
+2. **[HumanSignal/Adala](https://github.com/HumanSignal/Adala)** ★1.7k · 今天更新 · `autonomous`
+   Adala: Autonomous DAta (Labeling) Agent framework
+3. **[agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse)** ★2.4k · 65 天前更新 · `autonomous`
+   agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications.
+4. **[hexo-ai/sia](https://github.com/hexo-ai/sia)** ★2.2k · 124 天前更新 · `autonomous` · `self`
+   SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agen...
+5. **[aiwaves-cn/agents](https://github.com/aiwaves-cn/agents)** ★6.0k · 824 天前更新 · `autonomous` · `self`
+   An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents
 
 > 建议：只摘规则和机制，写成 AGENTS.md 条目；不引整套框架进会话。
 
 ## 5. GPT / Gemini 用法
 
-1. **[iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)** ★35.1k · 53 天前更新 · `gemini` · `cli`
-   Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Cus...
-2. **[promptslab/Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering)** ★6.5k · 今天更新 · `gpt` · `prompt`
-   This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-tra...
-3. **[thinkingjimmy/Learning-Prompt](https://github.com/thinkingjimmy/Learning-Prompt)** ★5.3k · 35 天前更新 · `gpt` · `prompt`
-   Free prompt engineering online course. ChatGPT and Midjourney tutorials are now included!
-4. **[NirDiamant/Prompt_Engineering](https://github.com/NirDiamant/Prompt_Engineering)** ★8.0k · 58 天前更新 · `gpt` · `prompt`
-   22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to adv...
-5. **[Codium-ai/AlphaCodium](https://github.com/Codium-ai/AlphaCodium)** ★4.0k · 11 天前更新 · `prompt`
-   Official implementation for the paper: "Code Generation with AlphaCodium: From Prompt Engineering to Flow E...
+1. **[yaojingang/yao-open-prompts](https://github.com/yaojingang/yao-open-prompts)** ★3.0k · 81 天前更新 · `prompt`
+   Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and every...
+2. **[brexhq/prompt-engineering](https://github.com/brexhq/prompt-engineering)** ★9.6k · 1163 天前更新 · `gpt` · `prompt`
+   Tips and tricks for working with Large Language Models like OpenAI's GPT-4.
+3. **[trigaten/Learn_Prompting](https://github.com/trigaten/Learn_Prompting)** ★4.7k · 713 天前更新 · `gpt` · `prompt`
+   Prompt Engineering, Generative AI, and LLM Guide by Learn Prompting | Join our discord for the largest Prom...
+4. **[promptslab/Promptify](https://github.com/promptslab/Promptify)** ★4.6k · 277 天前更新 · `gpt` · `prompt`
+   Prompt Engineering | Prompt Versioning | Use GPT or other prompt based models to get structured output. Joi...
+5. **[jasontang-ai/Context-Engineering](https://github.com/jasontang-ai/Context-Engineering)** ★9.3k · 305 天前更新 · `prompt`
+   "Context engineering is the delicate art and science of filling the context window with just the right info...
 
 > 建议：把可复用的提示词结构抄进本地提示词库；注意模型版本与配额差异。
 
 ## 6. 学术 PPT
 
-1. **[huangserva/3DCellForge](https://github.com/huangserva/3DCellForge)** ★2.7k · 10 天前更新 · `presentation`
-   AI-powered interactive 3D model generation, inspection, and presentation studio.
-2. **[sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill)** ★567 · 102 天前更新 · `ppt` · `pptx` · `presentation`
-   Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode co...
-3. **[sunbigfly/ppt-agent-skills](https://github.com/sunbigfly/ppt-agent-skills)** ★937 · 202 天前更新 · `ppt` · `pptx` · `slide` · `presentation`
-   A code-driven presentation generation framework. 像构建软件工程一样生成演示文稿。
-4. **[deathcats4/scholar-ppt-cn](https://github.com/deathcats4/scholar-ppt-cn)** ★75 · 111 天前更新 · `ppt` · `pptx` · `presentation` · `powerpoint`
-   AI academic PPT workflow skill for Codex / ChatGPT: paper-to-editable PowerPoint, planning table, mockup fa...
-5. **[eddyzzl/imagegen-pptx-pipeline](https://github.com/eddyzzl/imagegen-pptx-pipeline)** ★51 · 105 天前更新 · `ppt` · `pptx` · `slide` · `presentation`
-   Agent skill for ImageGen-driven editable PowerPoint deck generation and strict slide-image-to-PPTX conversion
+1. **[gnuhpc/ppt-master-plus](https://github.com/gnuhpc/ppt-master-plus)** ★130 · 114 天前更新 · `ppt` · `pptx`
+   PPT Master Plus skill: editable PPTX generation, beautification, speaker notes, live preview, and templates
+2. **[fangyuanopus/literature-report-ppt-builder](https://github.com/fangyuanopus/literature-report-ppt-builder)** ★129 · 170 天前更新 · `ppt` · `pptx` · `presentation`
+   Open-source Codex skill for academic literature-report PPT generation
+3. **[flyer-Li/paper-analyst](https://github.com/flyer-Li/paper-analyst)** ★77 · 246 天前更新 · `ppt` · `pptx` · `presentation`
+   A Claude Code skill for academic paper analysis. Supports 5 analysis modes (quick/standard/extended/present...
+4. **[GARCH-QUANT/garch-nature-paper2ppt](https://github.com/GARCH-QUANT/garch-nature-paper2ppt)** ★61 · 228 天前更新 · `ppt` · `pptx` · `slide`
+   Build Nature-style Chinese PPTX from academic papers — argument-driven slide generation
+5. **[rezoo/movis](https://github.com/rezoo/movis)** ★488 · 947 天前更新 · `presentation`
+   Python library for video editing, presentation video generation, motion graphics, shader art coding, and ot...
 
 > 建议：对比 dashi-ppt 的产物；优先找能生成可编辑 pptx、支持模板与图表的。
 
 ## 7. 自主学习 / 自我成长
 
-1. **[agentrq/agentrq](https://github.com/agentrq/agentrq)** ★1.2k · 今天更新 · `learn` · `memory`
-   AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, scheduled tasks, wor...
-2. **[ankimcp/anki-mcp-server](https://github.com/ankimcp/anki-mcp-server)** ★629 · 9 天前更新 · `learn`
-   A Model Context Protocol (MCP) server that enables AI assistants to interact with Anki, the spaced repetiti...
-3. **[ReflexioAI/reflexio](https://github.com/ReflexioAI/reflexio)** ★417 · 5 天前更新 · `learn`
-   Make your agents improve themselves. Reflexio is an AI agent self-improvement harness that enables your AI ...
-4. **[Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills)** ★929 · 104 天前更新 · `skill` · `learn`
-   A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden p...
-5. **[agno-agi/dash](https://github.com/agno-agi/dash)** ★2.3k · 170 天前更新 · `learn`
-   A self-learning data agent built with systems engineering principles. It grounds answers in 6 layers of con...
+1. **[ghostwright/ghost-os](https://github.com/ghostwright/ghost-os)** ★1.7k · 280 天前更新 · `learn`
+   Full computer-use for AI agents. Self-learning workflows. Native macOS. No screenshots required.
+2. **[moltlaunch/cashclaw](https://github.com/moltlaunch/cashclaw)** ★1.2k · 290 天前更新 · `learn`
+   An autonomous agent that takes work, does work, gets paid, and gets better at it.
+3. **[NeoLi00/memX](https://github.com/NeoLi00/memX)** ★372 · 216 天前更新 · `learn` · `memory`
+   memX: self-learning, self-maintaining memory plugin for AI agents; native support for claude code, codex, a...
+4. **[memodb-io/Acontext](https://github.com/memodb-io/Acontext)** ★3.7k · 65 天前更新 · `skill` · `learn` · `memory`
+   Agent Skills as a Memory Layer
 
 > 建议：只取可执行方法（练习回路、复盘格式），落成规则卡，不写空泛愿景。
 
@@ -119,13 +117,13 @@
 
 | 方向 | 合并 | <min★ | >max★ | 名字不符 | require 未中 | 去重 | 入选 |
 |---|---|---|---|---|---|---|---|
-| ComfyUI 优化 | 18 | 0 | 0 | 0 | 0 | 8 | 10 |
-| DSH 插件与工作流 | 33 | 0 | 5 | 10 | 0 | 9 | 9 |
-| 省 token / 上下文 | 27 | 0 | 0 | 0 | 6 | 11 | 10 |
-| 自主性与记忆 | 30 | 0 | 11 | 0 | 0 | 10 | 9 |
-| GPT / Gemini 用法 | 30 | 0 | 10 | 0 | 0 | 11 | 9 |
-| 学术 PPT | 18 | 0 | 0 | 0 | 0 | 9 | 9 |
-| 自主学习 / 自我成长 | 30 | 0 | 1 | 0 | 14 | 6 | 9 |
+| ComfyUI 优化 | 18 | 0 | 0 | 0 | 0 | 13 | 5 |
+| DSH 插件与工作流 | 33 | 0 | 5 | 10 | 0 | 13 | 5 |
+| 省 token / 上下文 | 27 | 0 | 0 | 0 | 6 | 12 | 9 |
+| 自主性与记忆 | 30 | 0 | 11 | 0 | 0 | 13 | 6 |
+| GPT / Gemini 用法 | 30 | 0 | 10 | 0 | 0 | 13 | 7 |
+| 学术 PPT | 18 | 0 | 0 | 0 | 0 | 12 | 6 |
+| 自主学习 / 自我成长 | 30 | 0 | 1 | 0 | 14 | 11 | 4 |
 
 _只统计，不改配置；改动需人工确认后改 `topics.json`。_
 
