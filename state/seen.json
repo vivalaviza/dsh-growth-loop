@@ -92,7 +92,7 @@
   },
   "Meirtz/Awesome-Context-Engineering": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
+   "last": "2026-12-30",
    "score": 48.3
   },
   "Minglink/dsh-infinite-gen-n": {
@@ -122,8 +122,8 @@
   },
   "OpenGVLab/VideoChat-Flash": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 48.1
+   "last": "2026-12-30",
+   "score": 46.4
   },
   "OthersideAI/self-operating-computer": {
    "first": "2026-12-22",
@@ -152,7 +152,7 @@
   },
   "QwenLM/qwen-code": {
    "first": "2026-12-19",
-   "last": "2026-12-19",
+   "last": "2026-12-30",
    "score": 91.0
   },
   "ReflexioAI/reflexio": {
@@ -197,7 +197,7 @@
   },
   "TransformerOptimus/SuperAGI": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
+   "last": "2026-12-30",
    "score": 57.0
   },
   "VoltAgent/awesome-agent-skills": {
@@ -217,8 +217,8 @@
   },
   "YihangChen-ee/HAC": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 42.6
+   "last": "2026-12-30",
+   "score": 42.5
   },
   "ZeroLu/awesome-nanobanana-pro": {
    "first": "2026-12-04",
@@ -332,8 +332,8 @@
   },
   "chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 48.4
+   "last": "2026-12-30",
+   "score": 48.5
   },
   "cnighswonger/claude-code-cache-fix": {
    "first": "2026-12-04",
@@ -512,7 +512,7 @@
   },
   "marv1nnnnn/llm-min.txt": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
+   "last": "2026-12-30",
    "score": 46.0
   },
   "memodb-io/Acontext": {
@@ -537,8 +537,8 @@
   },
   "microsoft/promptbase": {
    "first": "2026-12-04",
-   "last": "2026-12-18",
-   "score": 51.2
+   "last": "2026-12-30",
+   "score": 51.1
   },
   "mksglu/context-mode": {
    "first": "2026-12-04",
@@ -572,8 +572,8 @@
   },
   "officecli/officecli": {
    "first": "2026-12-04",
-   "last": "2026-12-19",
-   "score": 66.8
+   "last": "2026-12-30",
+   "score": 65.2
   },
   "ojuschugh1/sqz": {
    "first": "2026-12-04",
@@ -617,7 +617,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-26",
+   "last": "2026-12-30",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -652,8 +652,8 @@
   },
   "sixtysevenlf/dsh-blender-plugin": {
    "first": "2026-12-04",
-   "last": "2026-12-19",
-   "score": 89.8
+   "last": "2026-12-30",
+   "score": 90.1
   },
   "snchimata/tokenfold": {
    "first": "2026-12-04",
@@ -773,13 +773,13 @@
  },
  "last_run": {
   "new": 0,
-  "skipped": 87,
+  "skipped": 119,
   "topics": 7
  },
- "updated": "2026-12-29 15:34",
+ "updated": "2026-12-30 15:02",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
-  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@a27af8b",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@c66d095",
   "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.74.1",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
