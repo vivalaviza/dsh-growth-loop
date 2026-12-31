@@ -87,8 +87,8 @@
   },
   "Kyvin-Guan/markdownFly": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
-   "score": 54.2
+   "last": "2026-12-31",
+   "score": 53.4
   },
   "Meirtz/Awesome-Context-Engineering": {
    "first": "2026-12-04",
@@ -102,7 +102,7 @@
   },
   "Minglink/dsh-jailbreak-workflow": {
    "first": "2026-12-09",
-   "last": "2026-12-20",
+   "last": "2026-12-31",
    "score": 90.5
   },
   "NanmiCoder/dsh-agent-teams": {
@@ -192,8 +192,8 @@
   },
   "ThetaCursed/Illustrious-NoobAI-Style-Explorer": {
    "first": "2026-12-20",
-   "last": "2026-12-20",
-   "score": 30.5
+   "last": "2026-12-31",
+   "score": 30.7
   },
   "TransformerOptimus/SuperAGI": {
    "first": "2026-12-04",
@@ -617,7 +617,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -773,10 +773,10 @@
  },
  "last_run": {
   "new": 0,
-  "skipped": 119,
+  "skipped": 127,
   "topics": 7
  },
- "updated": "2026-12-30 15:02",
+ "updated": "2026-12-31 15:06",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@c66d095",
