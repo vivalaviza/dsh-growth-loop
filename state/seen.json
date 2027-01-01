@@ -12,7 +12,8 @@
   "2026-12-21": "11",
   "2026-12-22": "12",
   "2026-12-23": "13",
-  "2026-12-26": "14"
+  "2026-12-26": "14",
+  "2027-01-01": "15"
  },
  "items": {
   "1038lab/ComfyUI-MiniMax-Remover": {
@@ -87,8 +88,8 @@
   },
   "Kyvin-Guan/markdownFly": {
    "first": "2026-12-04",
-   "last": "2026-12-31",
-   "score": 53.4
+   "last": "2027-01-01",
+   "score": 71.8
   },
   "Meirtz/Awesome-Context-Engineering": {
    "first": "2026-12-04",
@@ -167,8 +168,8 @@
   },
   "ShZhao27208/Aut_Sci_Write": {
    "first": "2026-12-04",
-   "last": "2026-12-21",
-   "score": 66.0
+   "last": "2027-01-01",
+   "score": 64.5
   },
   "SqueezeAILab/KVQuant": {
    "first": "2026-12-04",
@@ -442,7 +443,7 @@
   },
   "humanlayer/12-factor-agents": {
    "first": "2026-12-04",
-   "last": "2026-12-17",
+   "last": "2027-01-01",
    "score": 59.3
   },
   "iOfficeAI/AionUi": {
@@ -562,8 +563,8 @@
   },
   "mukul975/Anthropic-Cybersecurity-Skills": {
    "first": "2026-12-04",
-   "last": "2026-12-21",
-   "score": 90.4
+   "last": "2027-01-01",
+   "score": 91.4
   },
   "no8d/ComfyUI-NO8D-controls": {
    "first": "2026-12-04",
@@ -617,7 +618,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -684,6 +685,11 @@
    "first": "2026-12-04",
    "last": "2026-12-28",
    "score": 61.6
+  },
+  "swcstudiospace/PumpDesk": {
+   "first": "2027-01-01",
+   "last": "2027-01-01",
+   "score": 67.9
   },
   "thinkingjimmy/Learning-Prompt": {
    "first": "2026-12-04",
@@ -772,11 +778,11 @@
   }
  },
  "last_run": {
-  "new": 0,
-  "skipped": 127,
+  "new": 1,
+  "skipped": 125,
   "topics": 7
  },
- "updated": "2026-12-31 15:06",
+ "updated": "2027-01-01 15:29",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
   "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@c66d095",
