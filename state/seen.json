@@ -128,8 +128,8 @@
   },
   "OthersideAI/self-operating-computer": {
    "first": "2026-12-22",
-   "last": "2026-12-22",
-   "score": 85.2
+   "last": "2027-01-02",
+   "score": 83.6
   },
   "PC2005-cloud/dsh-pet": {
    "first": "2026-12-04",
@@ -213,8 +213,8 @@
   },
   "Xu123-Bob/Baize": {
    "first": "2026-12-11",
-   "last": "2026-12-22",
-   "score": 70.6
+   "last": "2027-01-02",
+   "score": 69.4
   },
   "YihangChen-ee/HAC": {
    "first": "2026-12-04",
@@ -618,7 +618,7 @@
   },
   "reasoncorp/dossier": {
    "first": "2026-12-04",
-   "last": "2027-01-01",
+   "last": "2027-01-02",
    "score": -2.9
   },
   "rezoo/movis": {
@@ -778,14 +778,14 @@
   }
  },
  "last_run": {
-  "new": 1,
-  "skipped": 125,
+  "new": 0,
+  "skipped": 128,
   "topics": 7
  },
- "updated": "2027-01-01 15:29",
+ "updated": "2027-01-02 14:57",
  "watch": {
   "Comfy-Org/ComfyUI": "Comfy-Org/ComfyUI@v0.50.0",
-  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@c66d095",
+  "deepseek-ai/deepseek-harness": "deepseek-ai/deepseek-harness@361c7c0",
   "google-gemini/gemini-cli": "google-gemini/gemini-cli@v0.74.1",
   "ranxianglei/billion-context": "ranxianglei/billion-context@v0.1.219"
  }
